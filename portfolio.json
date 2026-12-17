@@ -79,6 +79,11 @@
       "symbol": "0939.HK",
       "name": "CCB",
       "exchange": "HK"
+    },
+    {
+      "symbol": "0100.HK",
+      "name": "MiniMax",
+      "exchange": "HK"
     }
   ]
 }
