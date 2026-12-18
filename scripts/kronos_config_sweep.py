@@ -46,7 +46,7 @@ PRED_LEN = 20
 HORIZONS = (5, 10, 20)
 DRIFT_WINDOW = 60          # parity with scripts/naive_baseline.py
 TICKERS = ["9988.HK", "0700.HK", "1211.HK", "1810.HK", "0175.HK", "3033.HK", "0939.HK",
-           "SPY", "QQQ", "AAPL", "MSFT", "NVDA", "GOOGL", "META", "TSM", "AMD"]
+           "0100.HK", "SPY", "QQQ", "AAPL", "MSFT", "NVDA", "GOOGL", "META", "TSM", "AMD"]
 
 
 def sign(x):
