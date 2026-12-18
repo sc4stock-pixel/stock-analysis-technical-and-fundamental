@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T19:43:40Z",
+  "updated": "2026-12-18T00:09:16Z",
   "data": {
     "AAPL": {
       "frequency": "Q",
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 114477000000.0,
           "grossProfit": 54820000000.0,
           "operatingIncome": 35631000000.0,
           "netIncome": 30711000000.0,
@@ -29,7 +29,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 109417000000.0,
           "grossProfit": 54770000000.0,
           "operatingIncome": 35695000000.0,
           "netIncome": 29789000000.0,
@@ -52,7 +52,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 111184000000.0,
           "grossProfit": 54781000000.0,
           "operatingIncome": 35885000000.0,
           "netIncome": 29578000000.0,
@@ -75,7 +75,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 143756000000.0,
           "grossProfit": 69231000000.0,
           "operatingIncome": 50852000000.0,
           "netIncome": 42097000000.0,
@@ -98,7 +98,7 @@
         },
         {
           "endDate": "2025-09-30",
-          "revenue": null,
+          "revenue": 102466000000.0,
           "grossProfit": 48341000000.0,
           "operatingIncome": 32427000000.0,
           "netIncome": 27466000000.0,
@@ -140,13 +140,13 @@
       ],
       "derived": {
         "altmanZ": [
-          null,
-          null,
-          null,
-          null
+          10.433549411152706,
+          11.030445438722706,
+          11.52894507339637,
+          10.646114916208715
         ],
         "piotroskiF": [
-          4,
+          5,
           3,
           null,
           null
@@ -159,7 +159,7 @@
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 92279000000.0,
           "grossProfit": 62559000000.0,
           "operatingIncome": 45915000000.0,
           "netIncome": 36629000000.0,
@@ -182,7 +182,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 90007000000.0,
           "grossProfit": 60482000000.0,
           "operatingIncome": 40603000000.0,
           "netIncome": 35766000000.0,
@@ -205,7 +205,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 82886000000.0,
           "grossProfit": 56058000000.0,
           "operatingIncome": 38398000000.0,
           "netIncome": 31778000000.0,
@@ -228,7 +228,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 81273000000.0,
           "grossProfit": 55295000000.0,
           "operatingIncome": 38275000000.0,
           "netIncome": 38458000000.0,
@@ -251,7 +251,7 @@
         },
         {
           "endDate": "2025-09-30",
-          "revenue": null,
+          "revenue": 77673000000.0,
           "grossProfit": 53630000000.0,
           "operatingIncome": 37961000000.0,
           "netIncome": 27747000000.0,
@@ -293,10 +293,10 @@
       ],
       "derived": {
         "altmanZ": [
-          null,
-          null,
-          null,
-          null
+          7.341900888237986,
+          7.174621409428916,
+          7.979596398664521,
+          8.177545874573276
         ],
         "piotroskiF": [
           5,
@@ -312,7 +312,7 @@
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 127577000000.0,
           "grossProfit": 76158000000.0,
           "operatingIncome": 40576000000.0,
           "netIncome": 26468000000.0,
@@ -335,7 +335,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 119796000000.0,
           "grossProfit": 73853000000.0,
           "operatingIncome": 40770000000.0,
           "netIncome": 112193000000.0,
@@ -358,7 +358,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 109896000000.0,
           "grossProfit": 68625000000.0,
           "operatingIncome": 39696000000.0,
           "netIncome": 62578000000.0,
@@ -381,7 +381,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 113829000000.0,
           "grossProfit": 68062000000.0,
           "operatingIncome": 35934000000.0,
           "netIncome": 34455000000.0,
@@ -404,7 +404,7 @@
         },
         {
           "endDate": "2025-09-30",
-          "revenue": null,
+          "revenue": 102346000000.0,
           "grossProfit": 60977000000.0,
           "operatingIncome": 31228000000.0,
           "netIncome": 34979000000.0,
@@ -448,13 +448,13 @@
       ],
       "derived": {
         "altmanZ": [
-          null,
-          null,
-          null,
-          null
+          7.5834665677600475,
+          8.998197205213986,
+          10.629995382340548,
+          12.850168638433189
         ],
         "piotroskiF": [
-          4,
+          5,
           2,
           null,
           null
@@ -467,7 +467,7 @@
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 64601000000.0,
           "grossProfit": 51232000000.0,
           "operatingIncome": 12988000000.0,
           "netIncome": 9860000000.0,
@@ -490,7 +490,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 60801000000.0,
           "grossProfit": 49471000000.0,
           "operatingIncome": 18775000000.0,
           "netIncome": 15848000000.0,
@@ -513,7 +513,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 56311000000.0,
           "grossProfit": 46093000000.0,
           "operatingIncome": 22872000000.0,
           "netIncome": 26773000000.0,
@@ -536,7 +536,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 59893000000.0,
           "grossProfit": 48987000000.0,
           "operatingIncome": 24745000000.0,
           "netIncome": 22768000000.0,
@@ -559,7 +559,7 @@
         },
         {
           "endDate": "2025-09-30",
-          "revenue": null,
+          "revenue": 51242000000.0,
           "grossProfit": 42036000000.0,
           "operatingIncome": 20535000000.0,
           "netIncome": 2709000000.0,
@@ -592,10 +592,10 @@
       ],
       "derived": {
         "altmanZ": [
-          null,
-          null,
-          null,
-          null
+          6.085857502938386,
+          6.673208175200265,
+          8.1542644371629,
+          8.334555749417603
         ],
         "piotroskiF": [
           4,
@@ -611,7 +611,7 @@
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 13377000000.0,
           "grossProfit": 7210000000.0,
           "operatingIncome": 2832000000.0,
           "netIncome": 2428000000.0,
@@ -634,7 +634,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 11536000000.0,
           "grossProfit": 6203000000.0,
           "operatingIncome": 1990000000.0,
           "netIncome": 2297000000.0,
@@ -657,7 +657,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 10253000000.0,
           "grossProfit": 5416000000.0,
           "operatingIncome": 1476000000.0,
           "netIncome": 1383000000.0,
@@ -680,7 +680,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 10270000000.0,
           "grossProfit": 5577000000.0,
           "operatingIncome": 1752000000.0,
           "netIncome": 1511000000.0,
@@ -703,7 +703,7 @@
         },
         {
           "endDate": "2025-09-30",
-          "revenue": null,
+          "revenue": 9246000000.0,
           "grossProfit": 4780000000.0,
           "operatingIncome": 1270000000.0,
           "netIncome": 1243000000.0,
@@ -745,13 +745,13 @@
       ],
       "derived": {
         "altmanZ": [
-          null,
-          null,
-          null,
-          null
+          19.684751976706536,
+          29.825855969845353,
+          33.79036057175398,
+          36.78234719113107
         ],
         "piotroskiF": [
-          4,
+          6,
           3,
           null,
           null
@@ -763,8 +763,17 @@
       "frequency": "Q",
       "periods": [
         {
+          "endDate": "2026-10-31",
+          "revenue": 115844000000.0,
+          "grossProfit": null,
+          "operatingIncome": null,
+          "netIncome": null,
+          "ebit": null,
+          "workingCapital": null
+        },
+        {
           "endDate": "2026-07-31",
-          "revenue": null,
+          "revenue": 96221000000.0,
           "grossProfit": 72142000000.0,
           "operatingIncome": 63734000000.0,
           "netIncome": 59688000000.0,
@@ -787,7 +796,7 @@
         },
         {
           "endDate": "2026-04-30",
-          "revenue": null,
+          "revenue": 81615000000.0,
           "grossProfit": 61157000000.0,
           "operatingIncome": 53536000000.0,
           "netIncome": 58321000000.0,
@@ -810,7 +819,7 @@
         },
         {
           "endDate": "2026-01-31",
-          "revenue": null,
+          "revenue": 68127000000.0,
           "grossProfit": 51093000000.0,
           "operatingIncome": 44299000000.0,
           "netIncome": 42960000000.0,
@@ -833,7 +842,7 @@
         },
         {
           "endDate": "2025-10-31",
-          "revenue": null,
+          "revenue": 57006000000.0,
           "grossProfit": 41849000000.0,
           "operatingIncome": 36010000000.0,
           "netIncome": 31910000000.0,
@@ -896,14 +905,14 @@
       "derived": {
         "altmanZ": [
           null,
-          null,
-          null,
-          null
+          24.308232401402066,
+          33.69685621655086,
+          42.7424336879129
         ],
         "piotroskiF": [
+          0,
           3,
           2,
-          null,
           null
         ],
         "zVariant": "Z"
@@ -914,7 +923,7 @@
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 1494243284000.0,
           "grossProfit": 992378650000.0,
           "operatingIncome": 876431811000.0,
           "netIncome": 763064422000.0,
@@ -937,7 +946,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 1270380250000.0,
           "grossProfit": 860310695000.0,
           "operatingIncome": 766568191000.0,
           "netIncome": 706561938000.0,
@@ -960,7 +969,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 1134103440000.0,
           "grossProfit": 751295421000.0,
           "operatingIncome": 658948859000.0,
           "netIncome": 572479752000.0,
@@ -983,7 +992,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 1046090449000.0,
           "grossProfit": 651986857000.0,
           "operatingIncome": 564880854000.0,
           "netIncome": 485465363000.0,
@@ -1006,7 +1015,7 @@
         },
         {
           "endDate": "2025-09-30",
-          "revenue": null,
+          "revenue": 989918318000.0,
           "grossProfit": 588542829000.0,
           "operatingIncome": 500685080000.0,
           "netIncome": 452301407000.0,
@@ -1057,13 +1066,13 @@
       ],
       "derived": {
         "altmanZ": [
-          null,
-          null,
-          null,
-          null
+          2.070451678272459,
+          2.0268406309735143,
+          1.9942089424598117,
+          1.983682623835384
         ],
         "piotroskiF": [
-          5,
+          7,
           3,
           3,
           null
@@ -1076,7 +1085,7 @@
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 271519000000.0,
           "grossProfit": 103043000000.0,
           "operatingIncome": 29116000000.0,
           "netIncome": 64577000000.0,
@@ -1099,7 +1108,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 268953000000.0,
           "grossProfit": 102857000000.0,
           "operatingIncome": 19619000000.0,
           "netIncome": 10614000000.0,
@@ -1122,7 +1131,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 243380000000.0,
           "grossProfit": 83988000000.0,
           "operatingIncome": -848000000.0,
           "netIncome": 25541000000.0,
@@ -1145,7 +1154,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 284843000000.0,
           "grossProfit": 115309000000.0,
           "operatingIncome": 20160000000.0,
           "netIncome": 16383000000.0,
@@ -1168,7 +1177,7 @@
         },
         {
           "endDate": "2025-09-30",
-          "revenue": null,
+          "revenue": 247795000000.0,
           "grossProfit": 97014000000.0,
           "operatingIncome": 5365000000.0,
           "netIncome": 21019000000.0,
@@ -1226,7 +1235,7 @@
       "periods": [
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 204785000000.0,
           "grossProfit": 118433000000.0,
           "operatingIncome": 68236000000.0,
           "netIncome": 56022000000.0,
@@ -1246,7 +1255,7 @@
         },
         {
           "endDate": "2025-06-30",
-          "revenue": null,
+          "revenue": 184504000000.0,
           "grossProfit": 105013000000.0,
           "operatingIncome": 64942000000.0,
           "netIncome": 55628000000.0,
@@ -1271,7 +1280,7 @@
           6.760512584152565
         ],
         "piotroskiF": [
-          2,
+          4,
           null
         ],
         "zVariant": "Zpp"
@@ -1282,7 +1291,7 @@
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 221488251000.0,
           "grossProfit": 39886542000.0,
           "operatingIncome": 14896490000.0,
           "netIncome": 10019570000.0,
@@ -1305,7 +1314,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 194590107000.0,
           "grossProfit": 36736868000.0,
           "operatingIncome": 14554386000.0,
           "netIncome": 8240857000.0,
@@ -1328,7 +1337,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 150225314000.0,
           "grossProfit": 28251694000.0,
           "operatingIncome": 7183560000.0,
           "netIncome": 4084551000.0,
@@ -1351,7 +1360,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 237699412000.0,
           "grossProfit": 41447903000.0,
           "operatingIncome": 13228268000.0,
           "netIncome": 9285849000.0,
@@ -1371,6 +1380,15 @@
           "capex": -41874569000.0,
           "fcf": null,
           "workingCapital": -96983799000.0
+        },
+        {
+          "endDate": "2025-09-30",
+          "revenue": 194984598000.0,
+          "grossProfit": null,
+          "operatingIncome": null,
+          "netIncome": null,
+          "ebit": null,
+          "workingCapital": null
         },
         {
           "endDate": "2025-06-30",
@@ -1422,9 +1440,9 @@
           3.4624121375707504
         ],
         "piotroskiF": [
+          1,
           3,
           1,
-          null,
           null
         ],
         "zVariant": "Zpp"
@@ -1435,7 +1453,7 @@
       "periods": [
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 108921609000.0,
           "grossProfit": 21608918000.0,
           "operatingIncome": 4407088000.0,
           "netIncome": 9462405000.0,
@@ -1455,7 +1473,7 @@
         },
         {
           "endDate": "2025-06-30",
-          "revenue": null,
+          "revenue": 115956091000.0,
           "grossProfit": 26100958000.0,
           "operatingIncome": 9231912000.0,
           "netIncome": 11904405000.0,
@@ -1554,7 +1572,7 @@
       "periods": [
         {
           "endDate": "2026-09-30",
-          "revenue": null,
+          "revenue": 202410000000.0,
           "grossProfit": null,
           "operatingIncome": null,
           "netIncome": 104662000000.0,
@@ -1577,7 +1595,7 @@
         },
         {
           "endDate": "2026-06-30",
-          "revenue": null,
+          "revenue": 225273000000.0,
           "grossProfit": null,
           "operatingIncome": null,
           "netIncome": 83273000000.0,
@@ -1600,7 +1618,7 @@
         },
         {
           "endDate": "2026-03-31",
-          "revenue": null,
+          "revenue": 211256000000.0,
           "grossProfit": null,
           "operatingIncome": null,
           "netIncome": 86291000000.0,
@@ -1623,7 +1641,7 @@
         },
         {
           "endDate": "2025-12-31",
-          "revenue": null,
+          "revenue": 187347000000.0,
           "grossProfit": null,
           "operatingIncome": null,
           "netIncome": 81546000000.0,
@@ -1642,6 +1660,15 @@
           "cfo": 283862000000.0,
           "capex": -11289000000.0,
           "fcf": 272573000000.0,
+          "workingCapital": null
+        },
+        {
+          "endDate": "2025-09-30",
+          "revenue": 179429000000.0,
+          "grossProfit": null,
+          "operatingIncome": null,
+          "netIncome": null,
+          "ebit": null,
           "workingCapital": null
         },
         {
@@ -1686,6 +1713,85 @@
           null,
           null,
           null,
+          null
+        ],
+        "zVariant": "Zpp"
+      }
+    },
+    "0100.HK": {
+      "frequency": "Q",
+      "periods": [
+        {
+          "endDate": "2026-06-30",
+          "ar": 39144000.0,
+          "inventory": null,
+          "ap": 170121000.0,
+          "totalAssets": 1714668000.0,
+          "totalLiab": 367985000.0,
+          "currentAssets": 1428617000.0,
+          "currentLiab": 362932000.0,
+          "retainedEarnings": 1346663000.0,
+          "sharesOutstanding": 313635308.0,
+          "longTermDebt": 1833000.0,
+          "bookEquity": 1346683000.0,
+          "workingCapital": 1065685000.0
+        },
+        {
+          "endDate": "2025-12-31",
+          "revenue": 25601000.0,
+          "grossProfit": 7603000.0,
+          "operatingIncome": -95841000.0,
+          "netIncome": -1359604000.0,
+          "ebit": -1359443000.0,
+          "ar": 10730000.0,
+          "inventory": null,
+          "ap": 57677000.0,
+          "totalAssets": 1088404000.0,
+          "totalLiab": 3736594000.0,
+          "currentAssets": 1007359000.0,
+          "currentLiab": 3733622000.0,
+          "retainedEarnings": -2648190000.0,
+          "sharesOutstanding": 305447288.0,
+          "longTermDebt": 638000.0,
+          "bookEquity": -2648190000.0,
+          "cfo": -70245000.0,
+          "capex": -441000.0,
+          "fcf": -70686000.0,
+          "workingCapital": -2726263000.0
+        },
+        {
+          "endDate": "2025-09-30",
+          "revenue": 23008000.0,
+          "grossProfit": 8791000.0,
+          "operatingIncome": -57226000.0,
+          "netIncome": -109825000.0,
+          "ebit": -109639000.0,
+          "ar": 8063000.0,
+          "inventory": null,
+          "ap": 70219000.0,
+          "totalAssets": 1133092000.0,
+          "totalLiab": 2436591000.0,
+          "currentAssets": 1051772000.0,
+          "currentLiab": 2434187000.0,
+          "retainedEarnings": -1303499000.0,
+          "sharesOutstanding": 305447288.0,
+          "longTermDebt": 937000.0,
+          "bookEquity": -1303499000.0,
+          "cfo": -40858000.0,
+          "capex": -96000.0,
+          "fcf": -40954000.0,
+          "workingCapital": -1382415000.0
+        }
+      ],
+      "derived": {
+        "altmanZ": [
+          null,
+          -30.251145976207372,
+          -9.715672657521608
+        ],
+        "piotroskiF": [
+          2,
+          3,
           null
         ],
         "zVariant": "Zpp"
