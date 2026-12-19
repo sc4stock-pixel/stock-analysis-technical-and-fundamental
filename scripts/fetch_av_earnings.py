@@ -14,7 +14,7 @@ so gaps in the series degrade to "no data" instead of wrong comparisons.
 
 Runs weekly via GitHub Actions. AV_KEY must be set as a GitHub secret.
 """
-import json, os, sys, time, warnings
+import json, math, os, sys, time, warnings
 from datetime import date as _date
 from datetime import datetime, timezone
 from pathlib import Path
@@ -147,10 +147,145 @@ def build_hk_semiannual(rows: list) -> list:
 
 
 # ═══════════════════════════════════════════════════════════════════
+# Cache merge + empty-overwrite guard
+# ═══════════════════════════════════════════════════════════════════
+# Incident 18 Dec 2026: every fetch failed, the script wrote data={}
+# over a populated cache and exited 0 (green run, Code 33 blank
+# universe-wide). The merge below is never-worse: a fresh entry only
+# replaces a prior one when it meets the consumer minimum
+# (analyze-stock.ts evaluateCode33 needs perYear+3 periods: 7 for
+# quarterly, 5 for semi-annual), prior entries still in the universe
+# are preserved, and a collapsed refresh fails loudly (exit 1) while
+# still writing the merged cache.
+
+MIN_PERIODS = {"Q": 7, "H": 5}
+
+
+def _entry_periods(entry) -> list:
+    """Period list for a cache entry, tolerating the old US-only
+    format (symbol -> [quarters]) as well as {frequency, quarters}."""
+    if isinstance(entry, list):
+        return entry
+    if isinstance(entry, dict):
+        return entry.get("quarters") or []
+    return []
+
+
+def entry_is_usable(entry) -> bool:
+    """True when the entry meets the consumer minimum period count."""
+    freq = entry.get("frequency", "Q") if isinstance(entry, dict) else "Q"
+    return len(_entry_periods(entry)) >= MIN_PERIODS.get(freq, MIN_PERIODS["Q"])
+
+
+def load_existing_cache(path) -> tuple[dict, str | None]:
+    """(data, updated) from the cache on disk; ({}, None) when the
+    file is missing or unreadable — a corrupt cache must not crash
+    the run before the guard can report counts."""
+    try:
+        with open(path) as f:
+            cache = json.load(f)
+    except (OSError, ValueError) as e:
+        print(f"WARNING: could not read existing cache {path}: {e}")
+        return {}, None
+    data = cache.get("data") if isinstance(cache, dict) else None
+    return (data if isinstance(data, dict) else {}), cache.get("updated")
+
+
+def load_existing_data(path) -> dict:
+    return load_existing_cache(path)[0]
+
+
+def merge_cache_data(existing: dict, fresh: dict, universe: list) -> dict:
+    """Never-worse merge, universe order, removed symbols pruned.
+
+    Fresh replaces prior only when usable (>=7Q / >=5H); a degraded
+    fresh entry never evicts a good prior one. A fresh entry with no
+    prior counterpart is kept even if degraded (chart data, and the
+    guard counts usable entries only)."""
+    merged: dict = {}
+    for symbol in universe:
+        if symbol in fresh and entry_is_usable(fresh[symbol]):
+            merged[symbol] = fresh[symbol]
+        elif symbol in existing:
+            merged[symbol] = existing[symbol]
+        elif symbol in fresh:
+            merged[symbol] = fresh[symbol]
+    return merged
+
+
+def guard_status(prior_count: int, fresh_count: int) -> str:
+    """'fail' | 'warn' | 'ok' for a refresh, vs the prior populated
+    count (not universe size — ETFs/semi-annual names legitimately
+    have no entry, so a universe % would false-fire).
+
+    fail: nothing usable fetched, or fewer than half (rounded up)
+          of the prior entries refreshed — upstream is broken.
+    warn: refreshed at least half but not all prior entries.
+    ok:   every prior entry refreshed (or first-ever population)."""
+    if fresh_count == 0 or fresh_count < math.ceil(prior_count / 2):
+        return "fail"
+    if fresh_count < prior_count:
+        return "warn"
+    return "ok"
+
+
+def _write_cache_atomic(out_path, cache: dict) -> None:
+    tmp_path = out_path.with_suffix(out_path.suffix + ".tmp")
+    with open(tmp_path, "w") as f:
+        json.dump(cache, f, indent=2)
+        f.write("\n")
+    os.replace(tmp_path, out_path)
+
+
+def finalize_cache(existing: dict, fresh: dict, universe: list,
+                   out_path, existing_updated: str | None = None) -> int:
+    """Merge, guard, write atomically. Returns the process exit code:
+    1 when the refresh collapsed (merged cache still written, so the
+    prior data survives), 0 otherwise. `updated` only advances when
+    something usable was fetched — a failed run must not fake
+    freshness."""
+    prior = [s for s in universe if s in existing and entry_is_usable(existing[s])]
+    refreshed = [s for s in universe if s in fresh and entry_is_usable(fresh[s])]
+    stale = [s for s in prior if s not in refreshed]
+    merged = merge_cache_data(existing, fresh, universe)
+    status = guard_status(len(prior), len(refreshed))
+
+    updated = (
+        datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        if refreshed or not existing_updated
+        else existing_updated
+    )
+    _write_cache_atomic(Path(out_path), {
+        "updated": updated,
+        "stocks": universe,
+        "data": merged,
+    })
+
+    print(f"\n✓ Wrote {out_path}  ({len(merged)}/{len(universe)} stocks populated; "
+          f"prior usable {len(prior)}, freshly refreshed {len(refreshed)})")
+    for sym, v in merged.items():
+        freq = v.get("frequency", "Q") if isinstance(v, dict) else "Q"
+        print(f"  {sym:<12} freq={freq}  n={len(_entry_periods(v))}"
+              f"{'  (stale — preserved)' if sym in stale else ''}")
+
+    if status == "fail":
+        print(f"::error::Earnings refresh collapsed: {len(refreshed)} usable "
+              f"entries fetched vs {len(prior)} prior (threshold "
+              f"{math.ceil(len(prior) / 2)}). Prior entries preserved in "
+              f"the merged cache; check AV_KEY/quota and Akshare upstream.")
+        return 1
+    if status == "warn" or stale:
+        print(f"::warning::Partial earnings refresh: {len(refreshed)}/"
+              f"{len(prior)} prior entries refreshed; stale preserved: "
+              f"{', '.join(stale) if stale else 'none'}")
+    return 0
+
+
+# ═══════════════════════════════════════════════════════════════════
 # Script body
 # ═══════════════════════════════════════════════════════════════════
 
-def main() -> None:
+def main() -> int:
     # ── Load portfolio ────────────────────────────────────────────────
     with open(ROOT / "portfolio.json") as f:
         raw = json.load(f)
@@ -161,6 +296,11 @@ def main() -> None:
     print(f"US stocks  ({len(us_syms)}): {us_syms}")
     print(f"HK stocks  ({len(hk_syms)}): {hk_syms}")
 
+    out_path = ROOT / "av_earnings_cache.json"
+    existing, existing_updated = load_existing_cache(out_path)
+    print(f"Existing cache: {len(existing)} entries "
+          f"(updated {existing_updated}) — preserved unless refreshed")
+
     data: dict = {}
 
     # ═══════════════════════════════════════════════════════════════════
@@ -170,7 +310,9 @@ def main() -> None:
 
     if us_syms:
         if not AV_KEY:
-            print("\nWARNING: AV_KEY not set — skipping US stocks")
+            # Total US failure: fresh count stays 0 for this tier and
+            # the guard fails the run if prior entries existed.
+            print("\nWARNING: AV_KEY not set — US tier cannot refresh")
         else:
             import urllib.request
             print(f"\n── Tier 1: Alpha Vantage — {len(us_syms)} US stocks ──")
@@ -281,25 +423,11 @@ def main() -> None:
                     print(f"ERROR: {e}")
 
     # ═══════════════════════════════════════════════════════════════════
-    # Write cache
+    # Merge with existing cache, guard, write (never-worse)
     # ═══════════════════════════════════════════════════════════════════
-    cache = {
-        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "stocks":  us_syms + hk_syms,
-        "data":    data,
-    }
-
-    out_path = ROOT / "av_earnings_cache.json"
-    with open(out_path, "w") as f:
-        json.dump(cache, f, indent=2)
-
-    total = len(data)
-    print(f"\n✓ Wrote {out_path}  ({total}/{len(us_syms + hk_syms)} stocks populated)")
-    for sym, v in data.items():
-        freq = v["frequency"]
-        n    = len(v["quarters"])
-        print(f"  {sym:<12} freq={freq}  n={n}")
+    return finalize_cache(existing, data, us_syms + hk_syms, out_path,
+                          existing_updated=existing_updated)
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
