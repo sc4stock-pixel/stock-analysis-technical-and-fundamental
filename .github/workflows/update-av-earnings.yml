@@ -21,16 +21,20 @@ jobs:
         run: pip install akshare pandas requests yfinance --quiet
 
       - name: Fetch quarterly EPS (existing)
+        id: earnings
+        continue-on-error: true
         env:
           AV_KEY: ${{ secrets.AV_KEY }}
         run: python scripts/fetch_av_earnings.py
 
       - name: Fetch quarterly fundamentals (new)
+        if: always()
         env:
           AV_KEY: ${{ secrets.AV_KEY }}
         run: python scripts/fetch_fundamentals.py
 
       - name: Commit and push cache files
+        if: always()
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -38,3 +42,9 @@ jobs:
           git diff --staged --quiet || git commit -m "chore: update earnings + fundamentals caches"
           git pull --rebase --autostash origin main
           git push
+
+      - name: Fail if earnings refresh collapsed
+        if: steps.earnings.outcome == 'failure'
+        run: |
+          echo "::error::Earnings refresh collapsed: the empty-overwrite guard in scripts/fetch_av_earnings.py tripped (refresh produced fewer usable entries than the prior cache). The merged cache and fundamentals were still committed by the previous steps — inspect the Alpha Vantage response and AV_KEY before the next scheduled run."
+          exit 1
