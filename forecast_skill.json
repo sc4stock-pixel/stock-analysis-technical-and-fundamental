@@ -2,8 +2,8 @@
   "_metadata": {
     "conviction_pct": 5.0,
     "drift_window": 60,
-    "generated_at_hk": "2026-12-25 10:50 HKT",
-    "history_days": 212,
+    "generated_at_hk": "2026-12-26 10:40 HKT",
+    "history_days": 213,
     "match_tol_days": 4
   },
   "NAIVE": {
@@ -11,14 +11,14 @@
     "horizons": {
       "2d": {
         "hits": 1584,
-        "n": 3293,
-        "rate": 0.481,
-        "ci_lo": 0.464,
-        "ci_hi": 0.4981,
-        "p": 0.0294,
-        "n_eff": 1646,
-        "ci_lo_eff": 0.457,
-        "p_eff": 0.1235
+        "n": 3294,
+        "rate": 0.4809,
+        "ci_lo": 0.4638,
+        "ci_hi": 0.4979,
+        "p": 0.0281,
+        "n_eff": 1647,
+        "ci_lo_eff": 0.4568,
+        "p_eff": 0.1206
       },
       "5d": {
         "hits": 1599,
@@ -106,14 +106,14 @@
     "horizons": {
       "2d": {
         "hits": 1621,
-        "n": 3293,
-        "rate": 0.4923,
-        "ci_lo": 0.4752,
-        "ci_hi": 0.5093,
-        "p": 0.3741,
-        "n_eff": 1646,
-        "ci_lo_eff": 0.4682,
-        "p_eff": 0.5298
+        "n": 3294,
+        "rate": 0.4921,
+        "ci_lo": 0.4751,
+        "ci_hi": 0.5092,
+        "p": 0.3649,
+        "n_eff": 1647,
+        "ci_lo_eff": 0.468,
+        "p_eff": 0.5217
       },
       "5d": {
         "hits": 1735,
