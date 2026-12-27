@@ -1,0 +1,3918 @@
+{
+  "meta": {
+    "generated_at": "2026-12-27T00:08:06.867814+00:00",
+    "issue": 93,
+    "basket": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "META",
+      "AMD",
+      "NVDA",
+      "TSM"
+    ],
+    "market": "SPY",
+    "reference": "QQQ",
+    "variants": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+    ],
+    "variant_labels": {
+      "M1": "M1 Top-1 all-in",
+      "M2": "M2 Top-3 equal-weight",
+      "M3": "M3 Top-3 + cash",
+      "M4": "M4 EW all 7 (basket)",
+      "M5": "M5 SPY buy-and-hold"
+    },
+    "lookback_months": 6,
+    "top_n": 3,
+    "cost_rate_one_way": 0.001,
+    "cash_rate_annual": 0.0,
+    "periods": {
+      "selection": [
+        "2013-06",
+        "2022-12"
+      ],
+      "locked": [
+        "2023-01",
+        "2026-11"
+      ],
+      "full": [
+        "2013-06",
+        "2026-11"
+      ]
+    },
+    "muse_reconciliation_window": [
+      "2022-01",
+      "2026-12"
+    ],
+    "note_partial_month": "Dec 2026 has bars only through 2026-12-24 at run time; excluded from selection/locked/full, included (MTD) only in the reconciliation window."
+  },
+  "coverage": {
+    "AAPL": {
+      "daily_bars": 11602,
+      "first_date": "1980-12-12",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 12.105586051940918,
+      "last_month_close": 354.0
+    },
+    "MSFT": {
+      "daily_bars": 10276,
+      "first_date": "1986-03-13",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 28.010478973388672,
+      "last_month_close": 487.20001220703125
+    },
+    "GOOGL": {
+      "daily_bars": 5624,
+      "first_date": "2004-08-19",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 21.80678939819336,
+      "last_month_close": 294.9324645996094
+    },
+    "META": {
+      "daily_bars": 3672,
+      "first_date": "2012-05-18",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 24.62514305114746,
+      "last_month_close": 632.986083984375
+    },
+    "AMD": {
+      "daily_bars": 11790,
+      "first_date": "1980-03-17",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 4.079999923706055,
+      "last_month_close": 427.7799987792969
+    },
+    "NVDA": {
+      "daily_bars": 7025,
+      "first_date": "1999-01-22",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 0.3262413740158081,
+      "last_month_close": 152.30657958984375
+    },
+    "TSM": {
+      "daily_bars": 7348,
+      "first_date": "1997-10-09",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 12.870216369628906,
+      "last_month_close": 364.2356872558594
+    },
+    "SPY": {
+      "daily_bars": 8535,
+      "first_date": "1993-01-29",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 127.90493774414062,
+      "last_month_close": 730.5382080078125
+    },
+    "QQQ": {
+      "daily_bars": 6993,
+      "first_date": "1999-03-10",
+      "last_date": "2026-12-24",
+      "months_in_window": 162,
+      "first_month_close": 63.90616989135742,
+      "last_month_close": 657.00341796875
+    }
+  },
+  "results": {
+    "selection": {
+      "start": "2013-06",
+      "end": "2022-12",
+      "months": 115,
+      "results": {
+        "M1": {
+          "months": 115,
+          "gross": {
+            "end_value": 293716.29777326557,
+            "total_return": 28.371629777326557,
+            "cagr": 0.4229023623039758,
+            "max_drawdown": 0.6449258964054004,
+            "max_drawdown_excl_initial": 0.6449258964054004,
+            "sharpe": 1.030007399792216,
+            "worst_month": -0.41048884932723506,
+            "best_month": 0.37315876601514697,
+            "win_months": 68,
+            "win_months_of": 115
+          },
+          "net": {
+            "end_value": 273019.09325812734,
+            "total_return": 26.301909325812733,
+            "cagr": 0.41209403825328206,
+            "max_drawdown": 0.6484624628547363,
+            "max_drawdown_excl_initial": 0.6484624628547363,
+            "sharpe": 1.01207679841955,
+            "worst_month": -0.41048884932723506,
+            "best_month": 0.37315876601514697,
+            "win_months": 66,
+            "win_months_of": 115
+          },
+          "switches": 36,
+          "rebalances": 114,
+          "turnover_total": 73.0,
+          "turnover_avg_month": 0.6347826086956522,
+          "cost_total": 0.073,
+          "cost_drag": 0.07580863399751303,
+          "cash_months": 0,
+          "cash_months_of": 115,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "1": 115
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.0787704779177858,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.44932367708945353,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.27206602001771363,
+              "months": 12
+            },
+            "2016": {
+              "return": 2.9110933636095058,
+              "months": 12
+            },
+            "2017": {
+              "return": -0.014919141559943894,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.6531308016554018,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.967029422778326,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.7178518154933768,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.633343172768617,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.6094850622291534,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.08201435695995207,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.4609764721592673,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.284863361787437,
+              "months": 12
+            },
+            "2016": {
+              "return": 2.926784795652934,
+              "months": 12
+            },
+            "2017": {
+              "return": -0.01096696555429899,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.6597632154643971,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.9907998915338119,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.7420953005075204,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6398961979757283,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.6055563721720396,
+              "months": 12
+            }
+          }
+        },
+        "M2": {
+          "months": 115,
+          "gross": {
+            "end_value": 219170.4727737641,
+            "total_return": 20.917047277376412,
+            "cagr": 0.38009089792514916,
+            "max_drawdown": 0.4499351636890541,
+            "max_drawdown_excl_initial": 0.4499351636890541,
+            "sharpe": 1.3364033380033935,
+            "worst_month": -0.17242394314498638,
+            "best_month": 0.21219143242582614,
+            "win_months": 76,
+            "win_months_of": 115
+          },
+          "net": {
+            "end_value": 208161.079435657,
+            "total_return": 19.8161079435657,
+            "cagr": 0.37268890996172055,
+            "max_drawdown": 0.45267038370188845,
+            "max_drawdown_excl_initial": 0.45267038370188845,
+            "sharpe": 1.3170700695627224,
+            "worst_month": -0.17297566051622304,
+            "best_month": 0.2113578617182048,
+            "win_months": 76,
+            "win_months_of": 115
+          },
+          "switches": 65,
+          "rebalances": 114,
+          "turnover_total": 51.51804530724472,
+          "turnover_avg_month": 0.4479830026716932,
+          "cost_total": 0.051518045307244714,
+          "cost_drag": 0.05288881748670082,
+          "cash_months": 0,
+          "cash_months_of": 115,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "3": 115
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.11663521846371117,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.11852247244650904,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.2803576932361538,
+              "months": 12
+            },
+            "2016": {
+              "return": 1.515648756205433,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.4735939140717069,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.3196126155171002,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.7797831805511639,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.5704891153071616,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6704297713002088,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.4300882004675668,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.12242806656053173,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.12550899235765178,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.28744807083541235,
+              "months": 12
+            },
+            "2016": {
+              "return": 1.5239744433623286,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.48190376255783685,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.32478278944438754,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.7897569477785122,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.5804096783764228,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6797649341928444,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.42762196837337285,
+              "months": 12
+            }
+          }
+        },
+        "M3": {
+          "months": 115,
+          "gross": {
+            "end_value": 233218.23387917932,
+            "total_return": 22.32182338791793,
+            "cagr": 0.38906651954446225,
+            "max_drawdown": 0.32820716570474723,
+            "max_drawdown_excl_initial": 0.32820716570474723,
+            "sharpe": 1.426463225261905,
+            "worst_month": -0.17242394314498638,
+            "best_month": 0.21219143242582614,
+            "win_months": 72,
+            "win_months_of": 115
+          },
+          "net": {
+            "end_value": 221801.57181588805,
+            "total_return": 21.180157181588804,
+            "cagr": 0.3818104795995776,
+            "max_drawdown": 0.3307406039376087,
+            "max_drawdown_excl_initial": 0.3307406039376087,
+            "sharpe": 1.4065122497771956,
+            "worst_month": -0.17297566051622304,
+            "best_month": 0.2113578617182048,
+            "win_months": 72,
+            "win_months_of": 115
+          },
+          "switches": 66,
+          "rebalances": 114,
+          "turnover_total": 50.1725769619124,
+          "turnover_avg_month": 0.43628327792967303,
+          "cost_total": 0.0501725769619124,
+          "cost_drag": 0.05147241279591985,
+          "cash_months": 12,
+          "cash_months_of": 115,
+          "avg_cash_weight": 0.08405797101449276,
+          "slots_histogram": {
+            "0": 7,
+            "1": 3,
+            "2": 2,
+            "3": 103
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.11663521846371117,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.11852247244650904,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.2803576932361538,
+              "months": 12
+            },
+            "2016": {
+              "return": 1.515648756205433,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.4735939140717069,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.21934302532594985,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.6784454003910791,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.5704891153071616,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6704297713002088,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.3031277398368275,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.12242806656053173,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.12550899235765178,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.28744807083541235,
+              "months": 12
+            },
+            "2016": {
+              "return": 1.5239744433623286,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.48190376255783685,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.2240631145357619,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.6876947397337889,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.5804096783764228,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6797649341928444,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.300956115039819,
+              "months": 12
+            }
+          }
+        },
+        "M4": {
+          "months": 115,
+          "gross": {
+            "end_value": 126153.79719212333,
+            "total_return": 11.615379719212333,
+            "cagr": 0.3027964181967546,
+            "max_drawdown": 0.4540203989632407,
+            "max_drawdown_excl_initial": 0.4540203989632407,
+            "sharpe": 1.2261111497832238,
+            "worst_month": -0.16220268965701332,
+            "best_month": 0.1882803310446382,
+            "win_months": 79,
+            "win_months_of": 115
+          },
+          "net": {
+            "end_value": 125260.52200870539,
+            "total_return": 11.52605220087054,
+            "cagr": 0.30183075419960725,
+            "max_drawdown": 0.45441912397421175,
+            "max_drawdown_excl_initial": 0.45441912397421175,
+            "sharpe": 1.2229612020271996,
+            "worst_month": -0.16223809536848754,
+            "best_month": 0.18821228856410332,
+            "win_months": 79,
+            "win_months_of": 115
+          },
+          "switches": 0,
+          "rebalances": 114,
+          "turnover_total": 7.105329773049496,
+          "turnover_avg_month": 0.06178547628738692,
+          "cost_total": 0.007105329773049496,
+          "cost_drag": 0.007131338502292417,
+          "cash_months": 0,
+          "cash_months_of": 115,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "7": 115
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.25606506684519514,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.17992957686331668,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.26945390029691496,
+              "months": 12
+            },
+            "2016": {
+              "return": 0.6442095239214811,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.42955230924741383,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.05008222679540464,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.7436637504000505,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.7332886603258424,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.5280063016428886,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.41589656632838745,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.25784527342348995,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.18054978482225725,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.2701270604132935,
+              "months": 12
+            },
+            "2016": {
+              "return": 0.6454253666348657,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.4303811093070511,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.050880484918557345,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.7445718469820983,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.7344007099429157,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.5288642789867506,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.4154103631371072,
+              "months": 12
+            }
+          }
+        },
+        "M5": {
+          "months": 115,
+          "gross": {
+            "end_value": 28046.649694252916,
+            "total_return": 1.8046649694252914,
+            "cagr": 0.1136158604635269,
+            "max_drawdown": 0.2392716382795392,
+            "max_drawdown_excl_initial": 0.2392716382795392,
+            "sharpe": 0.7963542283028437,
+            "worst_month": -0.12487133860587418,
+            "best_month": 0.12698395793877992,
+            "win_months": 79,
+            "win_months_of": 115
+          },
+          "net": {
+            "end_value": 28018.60304455867,
+            "total_return": 1.8018603044558668,
+            "cagr": 0.11349960499757383,
+            "max_drawdown": 0.239271638279539,
+            "max_drawdown_excl_initial": 0.239271638279539,
+            "sharpe": 0.7955792234733899,
+            "worst_month": -0.12487133860587418,
+            "best_month": 0.12698395793877992,
+            "win_months": 79,
+            "win_months_of": 115
+          },
+          "switches": 0,
+          "rebalances": 114,
+          "turnover_total": 1.0,
+          "turnover_avg_month": 0.008695652173913044,
+          "cost_total": 0.001,
+          "cost_drag": 0.0010010010010008674,
+          "cash_months": 0,
+          "cash_months_of": 115,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "1": 115
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.14651328046845058,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.13463795803117384,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.012342595658370703,
+              "months": 12
+            },
+            "2016": {
+              "return": 0.11997890983866766,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.21705423390107437,
+              "months": 12
+            },
+            "2018": {
+              "return": -0.04568988721002398,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.3122383276472491,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.18331682106595681,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.2872871071020402,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.1817536224339189,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.14766094140986064,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.13463795803117384,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.012342595658370703,
+              "months": 12
+            },
+            "2016": {
+              "return": 0.11997890983866766,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.21705423390107437,
+              "months": 12
+            },
+            "2018": {
+              "return": -0.04568988721002398,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.3122383276472491,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.18331682106595681,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.2872871071020402,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.1817536224339189,
+              "months": 12
+            }
+          }
+        }
+      }
+    },
+    "locked": {
+      "start": "2023-01",
+      "end": "2026-11",
+      "months": 47,
+      "results": {
+        "M1": {
+          "months": 47,
+          "gross": {
+            "end_value": 70899.3040247115,
+            "total_return": 6.08993040247115,
+            "cagr": 0.6488653222768328,
+            "max_drawdown": 0.30073886499513725,
+            "max_drawdown_excl_initial": 0.30073886499513725,
+            "sharpe": 1.104490784766987,
+            "worst_month": -0.18033771856415082,
+            "best_month": 0.7425650248110034,
+            "win_months": 25,
+            "win_months_of": 47
+          },
+          "net": {
+            "end_value": 68595.57814529684,
+            "total_return": 5.859557814529683,
+            "cagr": 0.6350175317895286,
+            "max_drawdown": 0.3007388649951373,
+            "max_drawdown_excl_initial": 0.3007388649951373,
+            "sharpe": 1.0908894116540397,
+            "worst_month": -0.18033771856415082,
+            "best_month": 0.7390798947613815,
+            "win_months": 25,
+            "win_months_of": 47
+          },
+          "switches": 16,
+          "rebalances": 46,
+          "turnover_total": 33.0,
+          "turnover_avg_month": 0.7021276595744681,
+          "cost_total": 0.033,
+          "cost_drag": 0.03358417469031294,
+          "cash_months": 0,
+          "cash_months_of": 47,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "1": 47
+          },
+          "yearly_net": {
+            "2023": {
+              "return": 1.6421139539870007,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.6014441936272883,
+              "months": 12
+            },
+            "2025": {
+              "return": -0.1393438111484584,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.8836624086710114,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2023": {
+              "return": 1.6553695694994195,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.614320062074809,
+              "months": 12
+            },
+            "2025": {
+              "return": -0.12719764974584669,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.8950097421671859,
+              "months": 11
+            }
+          }
+        },
+        "M2": {
+          "months": 47,
+          "gross": {
+            "end_value": 68614.79377930646,
+            "total_return": 5.861479377930646,
+            "cagr": 0.6351344599469575,
+            "max_drawdown": 0.22170251225109,
+            "max_drawdown_excl_initial": 0.22170251225109,
+            "sharpe": 1.5144458853150808,
+            "worst_month": -0.11244494012807704,
+            "best_month": 0.4175563768983016,
+            "win_months": 32,
+            "win_months_of": 47
+          },
+          "net": {
+            "end_value": 67124.66314327558,
+            "total_return": 5.712466314327558,
+            "cagr": 0.625993626603403,
+            "max_drawdown": 0.2227773291058814,
+            "max_drawdown_excl_initial": 0.2227773291058814,
+            "sharpe": 1.4988378075444475,
+            "worst_month": -0.11303664350132503,
+            "best_month": 0.4174884571801494,
+            "win_months": 32,
+            "win_months_of": 47
+          },
+          "switches": 27,
+          "rebalances": 46,
+          "turnover_total": 21.94835950930305,
+          "turnover_avg_month": 0.4669863725383628,
+          "cost_total": 0.021948359509303052,
+          "cost_drag": 0.022199450488864958,
+          "cash_months": 0,
+          "cash_months_of": 47,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "3": 47
+          },
+          "yearly_net": {
+            "2023": {
+              "return": 1.187382347603081,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.779779242598315,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1396106567347617,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5129855393046321,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2023": {
+              "return": 1.1979326454733044,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.7874370780006406,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.14823958025649886,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5210381508625006,
+              "months": 11
+            }
+          }
+        },
+        "M3": {
+          "months": 47,
+          "gross": {
+            "end_value": 51723.93534465583,
+            "total_return": 4.172393534465583,
+            "cagr": 0.521314910182205,
+            "max_drawdown": 0.21123125363873857,
+            "max_drawdown_excl_initial": 0.21123125363873857,
+            "sharpe": 1.328983633279261,
+            "worst_month": -0.11244494012807704,
+            "best_month": 0.4175563768983016,
+            "win_months": 30,
+            "win_months_of": 47
+          },
+          "net": {
+            "end_value": 50637.02240842902,
+            "total_return": 4.063702240842901,
+            "cagr": 0.5130880839850498,
+            "max_drawdown": 0.2130996132851502,
+            "max_drawdown_excl_initial": 0.2130996132851502,
+            "sharpe": 1.3135452282548092,
+            "worst_month": -0.11303664350132503,
+            "best_month": 0.4174884571801494,
+            "win_months": 30,
+            "win_months_of": 47
+          },
+          "switches": 29,
+          "rebalances": 46,
+          "turnover_total": 21.230146829127808,
+          "turnover_avg_month": 0.4517052516835704,
+          "cost_total": 0.02123014682912781,
+          "cost_drag": 0.021464787709276623,
+          "cash_months": 4,
+          "cash_months_of": 47,
+          "avg_cash_weight": 0.06382978723404255,
+          "slots_histogram": {
+            "0": 2,
+            "1": 1,
+            "2": 1,
+            "3": 43
+          },
+          "yearly_net": {
+            "2023": {
+              "return": 0.7881615507446476,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.779779242598315,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.05162401027106367,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5129855393046321,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2023": {
+              "return": 0.7943576834530495,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.7874370780006406,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.06025827752507418,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5210381508625006,
+              "months": 11
+            }
+          }
+        },
+        "M4": {
+          "months": 47,
+          "gross": {
+            "end_value": 52404.94752112564,
+            "total_return": 4.240494752112564,
+            "cagr": 0.526404089658352,
+            "max_drawdown": 0.15569714782201527,
+            "max_drawdown_excl_initial": 0.15569714782201527,
+            "sharpe": 1.733897952402542,
+            "worst_month": -0.09639203706402179,
+            "best_month": 0.23390218632561605,
+            "win_months": 31,
+            "win_months_of": 47
+          },
+          "net": {
+            "end_value": 52207.972996631484,
+            "total_return": 4.220797299663149,
+            "cagr": 0.5249371934471108,
+            "max_drawdown": 0.15583735244488928,
+            "max_drawdown_excl_initial": 0.15583735244488928,
+            "sharpe": 1.7310393183170887,
+            "worst_month": -0.09647203507178048,
+            "best_month": 0.2338551240631963,
+            "win_months": 31,
+            "win_months_of": 47
+          },
+          "switches": 0,
+          "rebalances": 46,
+          "turnover_total": 3.7651844070612914,
+          "turnover_avg_month": 0.08011030653321896,
+          "cost_total": 0.0037651844070612913,
+          "cost_drag": 0.0037728820559048692,
+          "cash_months": 0,
+          "cash_months_of": 47,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "7": 47
+          },
+          "yearly_net": {
+            "2023": {
+              "return": 1.0291620290175665,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.4973408879724488,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.4282550243607788,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.20307765416246792,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2023": {
+              "return": 1.0323511773008285,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.49821143915085875,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.4293718734993095,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.20407959405576626,
+              "months": 11
+            }
+          }
+        },
+        "M5": {
+          "months": 47,
+          "gross": {
+            "end_value": 20092.792748480722,
+            "total_return": 1.0092792748480721,
+            "cagr": 0.1950112468712608,
+            "max_drawdown": 0.0832583521728645,
+            "max_drawdown_excl_initial": 0.0832583521728645,
+            "sharpe": 1.4932012383315687,
+            "worst_month": -0.05571928367436019,
+            "best_month": 0.10505266672306868,
+            "win_months": 31,
+            "win_months_of": 47
+          },
+          "net": {
+            "end_value": 20072.69995573223,
+            "total_return": 1.007269995573223,
+            "cagr": 0.19470602394611736,
+            "max_drawdown": 0.08325835217286458,
+            "max_drawdown_excl_initial": 0.08325835217286458,
+            "sharpe": 1.4922689694568778,
+            "worst_month": -0.05571928367436019,
+            "best_month": 0.10505266672306868,
+            "win_months": 31,
+            "win_months_of": 47
+          },
+          "switches": 0,
+          "rebalances": 46,
+          "turnover_total": 1.0,
+          "turnover_avg_month": 0.02127659574468085,
+          "cost_total": 0.001,
+          "cost_drag": 0.0010010010010015336,
+          "cash_months": 0,
+          "cash_months_of": 47,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "1": 47
+          },
+          "yearly_net": {
+            "2023": {
+              "return": 0.2604961841928335,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.24886468636765513,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1771905914343057,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.08318363447765709,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2023": {
+              "return": 0.2617579421349683,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.24886468636765513,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1771905914343057,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.08318363447765709,
+              "months": 11
+            }
+          }
+        }
+      }
+    },
+    "full": {
+      "start": "2013-06",
+      "end": "2026-11",
+      "months": 162,
+      "results": {
+        "M1": {
+          "months": 162,
+          "gross": {
+            "end_value": 2082428.109283945,
+            "total_return": 207.2428109283945,
+            "cagr": 0.48506658819557735,
+            "max_drawdown": 0.6449258964054004,
+            "max_drawdown_excl_initial": 0.6449258964054004,
+            "sharpe": 1.048482436670793,
+            "worst_month": -0.41048884932723506,
+            "best_month": 0.7425650248110034,
+            "win_months": 93,
+            "win_months_of": 162
+          },
+          "net": {
+            "end_value": 1870915.5897550012,
+            "total_return": 186.09155897550013,
+            "cagr": 0.47333094511970786,
+            "max_drawdown": 0.6484624628547363,
+            "max_drawdown_excl_initial": 0.6484624628547363,
+            "sharpe": 1.0322493428239703,
+            "worst_month": -0.41048884932723506,
+            "best_month": 0.7390798947613815,
+            "win_months": 91,
+            "win_months_of": 162
+          },
+          "switches": 53,
+          "rebalances": 161,
+          "turnover_total": 107.0,
+          "turnover_avg_month": 0.6604938271604939,
+          "cost_total": 0.107,
+          "cost_drag": 0.11305294620835449,
+          "cash_months": 0,
+          "cash_months_of": 162,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "1": 162
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.0787704779177858,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.44932367708945353,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.27206602001771363,
+              "months": 12
+            },
+            "2016": {
+              "return": 2.9110933636095058,
+              "months": 12
+            },
+            "2017": {
+              "return": -0.014919141559943894,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.6531308016554018,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.967029422778326,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.7178518154933768,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.633343172768617,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.6094850622291534,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.6394691952743008,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.6014441936272883,
+              "months": 12
+            },
+            "2025": {
+              "return": -0.1393438111484584,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.8836624086710114,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.08201435695995207,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.4609764721592673,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.284863361787437,
+              "months": 12
+            },
+            "2016": {
+              "return": 2.926784795652934,
+              "months": 12
+            },
+            "2017": {
+              "return": -0.01096696555429899,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.6597632154643971,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.9907998915338119,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.7420953005075204,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6398961979757283,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.6055563721720396,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.6553695694994195,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.614320062074809,
+              "months": 12
+            },
+            "2025": {
+              "return": -0.12719764974584669,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.8950097421671859,
+              "months": 11
+            }
+          }
+        },
+        "M2": {
+          "months": 162,
+          "gross": {
+            "end_value": 1503833.6791884913,
+            "total_return": 149.38336791884913,
+            "cagr": 0.44968638365963054,
+            "max_drawdown": 0.4499351636890541,
+            "max_drawdown_excl_initial": 0.4499351636890541,
+            "sharpe": 1.3845271002407844,
+            "worst_month": -0.17242394314498638,
+            "best_month": 0.4175563768983016,
+            "win_months": 108,
+            "win_months_of": 162
+          },
+          "net": {
+            "end_value": 1398624.697904156,
+            "total_return": 138.86246979041562,
+            "cagr": 0.4419188824639575,
+            "max_drawdown": 0.45267038370188845,
+            "max_drawdown_excl_initial": 0.45267038370188845,
+            "sharpe": 1.366810953975325,
+            "worst_month": -0.17297566051622304,
+            "best_month": 0.4174884571801494,
+            "win_months": 108,
+            "win_months_of": 162
+          },
+          "switches": 92,
+          "rebalances": 161,
+          "turnover_total": 72.50087225214378,
+          "turnover_avg_month": 0.4475362484700233,
+          "cost_total": 0.07250087225214377,
+          "cost_drag": 0.07522316847542543,
+          "cash_months": 0,
+          "cash_months_of": 162,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "3": 162
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.11663521846371117,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.11852247244650904,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.2803576932361538,
+              "months": 12
+            },
+            "2016": {
+              "return": 1.515648756205433,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.4735939140717069,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.3196126155171002,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.7797831805511639,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.5704891153071616,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6704297713002088,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.4300882004675668,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.1894964505934844,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.779779242598315,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1396106567347617,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5129855393046321,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.12242806656053173,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.12550899235765178,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.28744807083541235,
+              "months": 12
+            },
+            "2016": {
+              "return": 1.5239744433623286,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.48190376255783685,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.32478278944438754,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.7897569477785122,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.5804096783764228,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6797649341928444,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.42762196837337285,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.1979326454733044,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.7874370780006406,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.14823958025649886,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5210381508625006,
+              "months": 11
+            }
+          }
+        },
+        "M3": {
+          "months": 162,
+          "gross": {
+            "end_value": 1206296.4850361496,
+            "total_return": 119.62964850361496,
+            "cagr": 0.42620443427094656,
+            "max_drawdown": 0.32820716570474723,
+            "max_drawdown_excl_initial": 0.32820716570474723,
+            "sharpe": 1.373367311510614,
+            "worst_month": -0.17242394314498638,
+            "best_month": 0.4175563768983016,
+            "win_months": 102,
+            "win_months_of": 162
+          },
+          "net": {
+            "end_value": 1123137.1162265902,
+            "total_return": 111.31371162265903,
+            "cagr": 0.4186782469150927,
+            "max_drawdown": 0.3307406039376087,
+            "max_drawdown_excl_initial": 0.3307406039376087,
+            "sharpe": 1.3551687192546666,
+            "worst_month": -0.17297566051622304,
+            "best_month": 0.4174884571801494,
+            "win_months": 102,
+            "win_months_of": 162
+          },
+          "switches": 95,
+          "rebalances": 161,
+          "turnover_total": 71.4027237910402,
+          "turnover_avg_month": 0.44075755426568025,
+          "cost_total": 0.0714027237910402,
+          "cost_drag": 0.07404204491874533,
+          "cash_months": 16,
+          "cash_months_of": 162,
+          "avg_cash_weight": 0.07818930041152264,
+          "slots_histogram": {
+            "0": 9,
+            "1": 4,
+            "2": 3,
+            "3": 146
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.11663521846371117,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.11852247244650904,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.2803576932361538,
+              "months": 12
+            },
+            "2016": {
+              "return": 1.515648756205433,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.4735939140717069,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.21934302532594985,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.6784454003910791,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.5704891153071616,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6704297713002088,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.3031277398368275,
+              "months": 12
+            },
+            "2023": {
+              "return": 0.7881615507446476,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.779779242598315,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.05162401027106367,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5129855393046321,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.12242806656053173,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.12550899235765178,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.28744807083541235,
+              "months": 12
+            },
+            "2016": {
+              "return": 1.5239744433623286,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.48190376255783685,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.2240631145357619,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.6876947397337889,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.5804096783764228,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.6797649341928444,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.300956115039819,
+              "months": 12
+            },
+            "2023": {
+              "return": 0.7943576834530495,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.7874370780006406,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.06025827752507418,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5210381508625006,
+              "months": 11
+            }
+          }
+        },
+        "M4": {
+          "months": 162,
+          "gross": {
+            "end_value": 661108.3121443953,
+            "total_return": 65.11083121443953,
+            "cagr": 0.3640648210715105,
+            "max_drawdown": 0.4540203989632407,
+            "max_drawdown_excl_initial": 0.4540203989632407,
+            "sharpe": 1.3820426951438884,
+            "worst_month": -0.16220268965701332,
+            "best_month": 0.23390218632561605,
+            "win_months": 110,
+            "win_months_of": 162
+          },
+          "net": {
+            "end_value": 654581.8409831435,
+            "total_return": 64.45818409831435,
+            "cagr": 0.3630627465347034,
+            "max_drawdown": 0.45441912397421175,
+            "max_drawdown_excl_initial": 0.45441912397421175,
+            "sharpe": 1.3790135582383665,
+            "worst_month": -0.16223809536848754,
+            "best_month": 0.2338551240631963,
+            "win_months": 110,
+            "win_months_of": 162
+          },
+          "switches": 0,
+          "rebalances": 161,
+          "turnover_total": 9.920266344587592,
+          "turnover_avg_month": 0.06123621200362711,
+          "cost_total": 0.009920266344587592,
+          "cost_drag": 0.00997044334662478,
+          "cash_months": 0,
+          "cash_months_of": 162,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "7": 162
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.25606506684519514,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.17992957686331668,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.26945390029691496,
+              "months": 12
+            },
+            "2016": {
+              "return": 0.6442095239214811,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.42955230924741383,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.05008222679540464,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.7436637504000505,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.7332886603258424,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.5280063016428886,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.41589656632838745,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.0310921659805294,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.4973408879724488,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.4282550243607788,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.20307765416246792,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.25784527342348995,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.18054978482225725,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.2701270604132935,
+              "months": 12
+            },
+            "2016": {
+              "return": 0.6454253666348657,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.4303811093070511,
+              "months": 12
+            },
+            "2018": {
+              "return": 0.050880484918557345,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.7445718469820983,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.7344007099429157,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.5288642789867506,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.4154103631371072,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.0323511773008285,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.49821143915085875,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.4293718734993095,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.20407959405576626,
+              "months": 11
+            }
+          }
+        },
+        "M5": {
+          "months": 162,
+          "gross": {
+            "end_value": 56353.55195958641,
+            "total_return": 4.635355195958641,
+            "cagr": 0.13664226176279137,
+            "max_drawdown": 0.2392716382795392,
+            "max_drawdown_excl_initial": 0.2392716382795392,
+            "sharpe": 0.9716341326131269,
+            "worst_month": -0.12487133860587418,
+            "best_month": 0.12698395793877992,
+            "win_months": 110,
+            "win_months_of": 162
+          },
+          "net": {
+            "end_value": 56297.19840762683,
+            "total_return": 4.629719840762682,
+            "cagr": 0.13655802703515407,
+            "max_drawdown": 0.239271638279539,
+            "max_drawdown_excl_initial": 0.239271638279539,
+            "sharpe": 0.9710342211019973,
+            "worst_month": -0.12487133860587418,
+            "best_month": 0.12698395793877992,
+            "win_months": 110,
+            "win_months_of": 162
+          },
+          "switches": 0,
+          "rebalances": 161,
+          "turnover_total": 1.0,
+          "turnover_avg_month": 0.006172839506172839,
+          "cost_total": 0.001,
+          "cost_drag": 0.0010010010010008674,
+          "cash_months": 0,
+          "cash_months_of": 162,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "1": 162
+          },
+          "yearly_net": {
+            "2013": {
+              "return": 0.14651328046845058,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.13463795803117384,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.012342595658370703,
+              "months": 12
+            },
+            "2016": {
+              "return": 0.11997890983866766,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.21705423390107437,
+              "months": 12
+            },
+            "2018": {
+              "return": -0.04568988721002398,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.3122383276472491,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.18331682106595681,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.2872871071020402,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.1817536224339189,
+              "months": 12
+            },
+            "2023": {
+              "return": 0.2617579421349683,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.24886468636765513,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1771905914343057,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.08318363447765709,
+              "months": 11
+            }
+          },
+          "yearly_gross": {
+            "2013": {
+              "return": 0.14766094140986064,
+              "months": 7
+            },
+            "2014": {
+              "return": 0.13463795803117384,
+              "months": 12
+            },
+            "2015": {
+              "return": 0.012342595658370703,
+              "months": 12
+            },
+            "2016": {
+              "return": 0.11997890983866766,
+              "months": 12
+            },
+            "2017": {
+              "return": 0.21705423390107437,
+              "months": 12
+            },
+            "2018": {
+              "return": -0.04568988721002398,
+              "months": 12
+            },
+            "2019": {
+              "return": 0.3122383276472491,
+              "months": 12
+            },
+            "2020": {
+              "return": 0.18331682106595681,
+              "months": 12
+            },
+            "2021": {
+              "return": 0.2872871071020402,
+              "months": 12
+            },
+            "2022": {
+              "return": -0.1817536224339189,
+              "months": 12
+            },
+            "2023": {
+              "return": 0.2617579421349683,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.24886468636765513,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1771905914343057,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.08318363447765709,
+              "months": 11
+            }
+          }
+        }
+      }
+    }
+  },
+  "ranking_on_selection": [
+    "M3",
+    "M2",
+    "M4",
+    "M1",
+    "M5"
+  ],
+  "sensitivity": {
+    "3": {
+      "selection": {
+        "start": "2013-06",
+        "end": "2022-12",
+        "months": 115,
+        "results": {
+          "M2": {
+            "months": 115,
+            "gross": {
+              "end_value": 85506.65318458522,
+              "total_return": 7.550665318458522,
+              "cagr": 0.2509851786596837,
+              "max_drawdown": 0.560321198612383,
+              "max_drawdown_excl_initial": 0.560321198612383,
+              "sharpe": 0.9488563207370887,
+              "worst_month": -0.19895717644232097,
+              "best_month": 0.21786157905271866,
+              "win_months": 73,
+              "win_months_of": 115
+            },
+            "net": {
+              "end_value": 79348.3235686228,
+              "total_return": 6.93483235686228,
+              "cagr": 0.24126585612111828,
+              "max_drawdown": 0.5642221405018998,
+              "max_drawdown_excl_initial": 0.5642221405018998,
+              "sharpe": 0.920791143208568,
+              "worst_month": -0.19949120499135953,
+              "best_month": 0.2169867474455589,
+              "win_months": 73,
+              "win_months_of": 115
+            },
+            "switches": 85,
+            "rebalances": 114,
+            "turnover_total": 74.71141873936436,
+            "turnover_avg_month": 0.6496645107770814,
+            "cost_total": 0.07471141873936436,
+            "cost_drag": 0.07761133870253101,
+            "cash_months": 0,
+            "cash_months_of": 115,
+            "avg_cash_weight": 0.0,
+            "slots_histogram": {
+              "3": 115
+            },
+            "yearly_net": {
+              "2013": {
+                "return": 0.05160736177688907,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.1384906870837539,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.2648499085106102,
+                "months": 12
+              },
+              "2016": {
+                "return": 0.9200656929835926,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.27361839976828883,
+                "months": 12
+              },
+              "2018": {
+                "return": 0.10840550147686945,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.48949508838180145,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.589616952230867,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.764782961568039,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.5373647573261056,
+                "months": 12
+              }
+            },
+            "yearly_gross": {
+              "2013": {
+                "return": 0.05700734690413123,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.14701808629151047,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.27603830533736873,
+                "months": 12
+              },
+              "2016": {
+                "return": 0.9337569306211708,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.2824803876516795,
+                "months": 12
+              },
+              "2018": {
+                "return": 0.11776425626563869,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.5026979186429847,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.6016933177953745,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.7748968876949918,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.533275160813616,
+                "months": 12
+              }
+            }
+          },
+          "M3": {
+            "months": 115,
+            "gross": {
+              "end_value": 106150.65423082479,
+              "total_return": 9.615065423082479,
+              "cagr": 0.2795368589183447,
+              "max_drawdown": 0.3285550544496431,
+              "max_drawdown_excl_initial": 0.3285550544496431,
+              "sharpe": 1.1196186500526426,
+              "worst_month": -0.192731666549434,
+              "best_month": 0.21786157905271866,
+              "win_months": 68,
+              "win_months_of": 115
+            },
+            "net": {
+              "end_value": 98898.63237808463,
+              "total_return": 8.889863237808463,
+              "cagr": 0.2701234748762231,
+              "max_drawdown": 0.3320432698716699,
+              "max_drawdown_excl_initial": 0.3320432698716699,
+              "sharpe": 1.0903065321525758,
+              "worst_month": -0.1928065979903526,
+              "best_month": 0.2169867474455589,
+              "win_months": 68,
+              "win_months_of": 115
+            },
+            "switches": 86,
+            "rebalances": 114,
+            "turnover_total": 70.73207104385543,
+            "turnover_avg_month": 0.6150614873378732,
+            "cost_total": 0.07073207104385544,
+            "cost_drag": 0.0733278274770881,
+            "cash_months": 17,
+            "cash_months_of": 115,
+            "avg_cash_weight": 0.10434782608695652,
+            "slots_histogram": {
+              "0": 8,
+              "1": 3,
+              "2": 6,
+              "3": 98
+            },
+            "yearly_net": {
+              "2013": {
+                "return": 0.05160736177688907,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.1384906870837539,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.2940703368157487,
+                "months": 12
+              },
+              "2016": {
+                "return": 0.8412289086612241,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.27361839976828883,
+                "months": 12
+              },
+              "2018": {
+                "return": 0.0020160657710195373,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.4305007778947507,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.5174913583056335,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.764782961568039,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.29087649314150554,
+                "months": 12
+              }
+            },
+            "yearly_gross": {
+              "2013": {
+                "return": 0.05700734690413123,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.14701808629151047,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.30546615344509487,
+                "months": 12
+              },
+              "2016": {
+                "return": 0.8543496690823109,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.2824803876516795,
+                "months": 12
+              },
+              "2018": {
+                "return": 0.009915294359781113,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.4426631832247303,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.5300569674285687,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.7748968876949918,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.28725234592734505,
+                "months": 12
+              }
+            }
+          }
+        }
+      },
+      "locked": {
+        "start": "2023-01",
+        "end": "2026-11",
+        "months": 47,
+        "results": {
+          "M2": {
+            "months": 47,
+            "gross": {
+              "end_value": 71873.19129330477,
+              "total_return": 6.1873191293304775,
+              "cagr": 0.6546187417578053,
+              "max_drawdown": 0.22511510355794695,
+              "max_drawdown_excl_initial": 0.22511510355794695,
+              "sharpe": 1.7147249521148842,
+              "worst_month": -0.11244494012807704,
+              "best_month": 0.35294567548708533,
+              "win_months": 32,
+              "win_months_of": 47
+            },
+            "net": {
+              "end_value": 69770.89755405819,
+              "total_return": 5.977089755405819,
+              "cagr": 0.642124976806757,
+              "max_drawdown": 0.22883291367272793,
+              "max_drawdown_excl_initial": 0.22883291367272793,
+              "sharpe": 1.6919152391414913,
+              "worst_month": -0.11307472473997837,
+              "best_month": 0.3520247681588038,
+              "win_months": 32,
+              "win_months_of": 47
+            },
+            "switches": 38,
+            "rebalances": 46,
+            "turnover_total": 29.67473865695097,
+            "turnover_avg_month": 0.6313774182329994,
+            "cost_total": 0.029674738656950972,
+            "cost_drag": 0.030131384473271794,
+            "cash_months": 0,
+            "cash_months_of": 47,
+            "avg_cash_weight": 0.0,
+            "slots_histogram": {
+              "3": 47
+            },
+            "yearly_net": {
+              "2023": {
+                "return": 1.193881540130025,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.6500716358070182,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.3424618839082729,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.43567577809548363,
+                "months": 11
+              }
+            },
+            "yearly_gross": {
+              "2023": {
+                "return": 1.2098374022736396,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.6615721885901475,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.3536925216673239,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.4459969095016685,
+                "months": 11
+              }
+            }
+          },
+          "M3": {
+            "months": 47,
+            "gross": {
+              "end_value": 48492.958139986884,
+              "total_return": 3.8492958139986886,
+              "cagr": 0.4964661459363664,
+              "max_drawdown": 0.21520269378868037,
+              "max_drawdown_excl_initial": 0.21520269378868037,
+              "sharpe": 1.5758328660019598,
+              "worst_month": -0.11244494012807704,
+              "best_month": 0.2050169307736423,
+              "win_months": 31,
+              "win_months_of": 47
+            },
+            "net": {
+              "end_value": 47047.20368589072,
+              "total_return": 3.704720368589072,
+              "cagr": 0.48494634398452874,
+              "max_drawdown": 0.21920902088167743,
+              "max_drawdown_excl_initial": 0.21920902088167743,
+              "sharpe": 1.5490940991806885,
+              "worst_month": -0.11307472473997837,
+              "best_month": 0.20381191384286867,
+              "win_months": 31,
+              "win_months_of": 47
+            },
+            "switches": 37,
+            "rebalances": 46,
+            "turnover_total": 30.254610187504856,
+            "turnover_avg_month": 0.6437151103724438,
+            "cost_total": 0.030254610187504857,
+            "cost_drag": 0.03072987002051586,
+            "cash_months": 4,
+            "cash_months_of": 47,
+            "avg_cash_weight": 0.07092198581560284,
+            "slots_histogram": {
+              "0": 2,
+              "1": 2,
+              "3": 43
+            },
+            "yearly_net": {
+              "2023": {
+                "return": 1.0893575575437469,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.6500716358070182,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.21622605577127296,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.12202864655074186,
+                "months": 11
+              }
+            },
+            "yearly_gross": {
+              "2023": {
+                "return": 1.1059834885224333,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.6615721885901475,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.22634487286129934,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.13003496536046422,
+                "months": 11
+              }
+            }
+          }
+        }
+      },
+      "full": {
+        "start": "2013-06",
+        "end": "2026-11",
+        "months": 162,
+        "results": {
+          "M2": {
+            "months": 162,
+            "gross": {
+              "end_value": 614563.604118596,
+              "total_return": 60.45636041185959,
+              "cagr": 0.3567081451753371,
+              "max_drawdown": 0.560321198612383,
+              "max_drawdown_excl_initial": 0.560321198612383,
+              "sharpe": 1.1879655353346543,
+              "worst_month": -0.19895717644232097,
+              "best_month": 0.35294567548708533,
+              "win_months": 105,
+              "win_months_of": 162
+            },
+            "net": {
+              "end_value": 554158.7672400974,
+              "total_return": 54.41587672400974,
+              "cagr": 0.3463503560142993,
+              "max_drawdown": 0.5642221405018998,
+              "max_drawdown_excl_initial": 0.5642221405018998,
+              "sharpe": 1.16186561036969,
+              "worst_month": -0.19949120499135953,
+              "best_month": 0.3520247681588038,
+              "win_months": 105,
+              "win_months_of": 162
+            },
+            "switches": 123,
+            "rebalances": 161,
+            "turnover_total": 103.41463721227802,
+            "turnover_avg_month": 0.6383619581004816,
+            "cost_total": 0.10341463721227802,
+            "cost_drag": 0.10900276319607016,
+            "cash_months": 0,
+            "cash_months_of": 162,
+            "avg_cash_weight": 0.0,
+            "slots_histogram": {
+              "3": 162
+            },
+            "yearly_net": {
+              "2013": {
+                "return": 0.05160736177688907,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.1384906870837539,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.2648499085106102,
+                "months": 12
+              },
+              "2016": {
+                "return": 0.9200656929835926,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.27361839976828883,
+                "months": 12
+              },
+              "2018": {
+                "return": 0.10840550147686945,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.48949508838180145,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.589616952230867,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.764782961568039,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.5373647573261056,
+                "months": 12
+              },
+              "2023": {
+                "return": 1.1960150738613793,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.6500716358070182,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.3424618839082729,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.43567577809548363,
+                "months": 11
+              }
+            },
+            "yearly_gross": {
+              "2013": {
+                "return": 0.05700734690413123,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.14701808629151047,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.27603830533736873,
+                "months": 12
+              },
+              "2016": {
+                "return": 0.9337569306211708,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.2824803876516795,
+                "months": 12
+              },
+              "2018": {
+                "return": 0.11776425626563869,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.5026979186429847,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.6016933177953745,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.7748968876949918,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.533275160813616,
+                "months": 12
+              },
+              "2023": {
+                "return": 1.2098374022736396,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.6615721885901475,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.3536925216673239,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.4459969095016685,
+                "months": 11
+              }
+            }
+          },
+          "M3": {
+            "months": 162,
+            "gross": {
+              "end_value": 514755.9232147609,
+              "total_return": 50.47559232147609,
+              "cagr": 0.3390145167479526,
+              "max_drawdown": 0.3285550544496431,
+              "max_drawdown_excl_initial": 0.3285550544496431,
+              "sharpe": 1.262025186382464,
+              "worst_month": -0.192731666549434,
+              "best_month": 0.21786157905271866,
+              "win_months": 99,
+              "win_months_of": 162
+            },
+            "net": {
+              "end_value": 465587.8004280403,
+              "total_return": 45.55878004280403,
+              "cagr": 0.329093926690498,
+              "max_drawdown": 0.3320432698716699,
+              "max_drawdown_excl_initial": 0.3320432698716699,
+              "sharpe": 1.2336351590782186,
+              "worst_month": -0.1928065979903526,
+              "best_month": 0.2169867474455589,
+              "win_months": 99,
+              "win_months_of": 162
+            },
+            "switches": 124,
+            "rebalances": 161,
+            "turnover_total": 100.34817062268834,
+            "turnover_avg_month": 0.6194331519919034,
+            "cost_total": 0.10034817062268835,
+            "cost_drag": 0.10560440531628545,
+            "cash_months": 21,
+            "cash_months_of": 162,
+            "avg_cash_weight": 0.09465020576131687,
+            "slots_histogram": {
+              "0": 10,
+              "1": 5,
+              "2": 6,
+              "3": 141
+            },
+            "yearly_net": {
+              "2013": {
+                "return": 0.05160736177688907,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.1384906870837539,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.2940703368157487,
+                "months": 12
+              },
+              "2016": {
+                "return": 0.8412289086612241,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.27361839976828883,
+                "months": 12
+              },
+              "2018": {
+                "return": 0.0020160657710195373,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.4305007778947507,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.5174913583056335,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.764782961568039,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.29087649314150554,
+                "months": 12
+              },
+              "2023": {
+                "return": 1.0906929699219257,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.6500716358070182,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.21622605577127296,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.12202864655074186,
+                "months": 11
+              }
+            },
+            "yearly_gross": {
+              "2013": {
+                "return": 0.05700734690413123,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.14701808629151047,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.30546615344509487,
+                "months": 12
+              },
+              "2016": {
+                "return": 0.8543496690823109,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.2824803876516795,
+                "months": 12
+              },
+              "2018": {
+                "return": 0.009915294359781113,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.4426631832247303,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.5300569674285687,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.7748968876949918,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.28725234592734505,
+                "months": 12
+              },
+              "2023": {
+                "return": 1.1059834885224333,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.6615721885901475,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.22634487286129934,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.13003496536046422,
+                "months": 11
+              }
+            }
+          }
+        }
+      }
+    },
+    "12": {
+      "selection": {
+        "start": "2013-06",
+        "end": "2022-12",
+        "months": 115,
+        "results": {
+          "M2": {
+            "months": 115,
+            "gross": {
+              "end_value": 151073.88631005716,
+              "total_return": 14.107388631005715,
+              "cagr": 0.32753460461386785,
+              "max_drawdown": 0.5688341881130775,
+              "max_drawdown_excl_initial": 0.5688341881130775,
+              "sharpe": 1.1529064937431053,
+              "worst_month": -0.24211962108635848,
+              "best_month": 0.25150391001299105,
+              "win_months": 79,
+              "win_months_of": 115
+            },
+            "net": {
+              "end_value": 144679.92286697344,
+              "total_return": 13.467992286697344,
+              "cagr": 0.3215575501578072,
+              "max_drawdown": 0.5724688995267211,
+              "max_drawdown_excl_initial": 0.5724688995267211,
+              "sharpe": 1.1365598849192113,
+              "worst_month": -0.2421873389748782,
+              "best_month": 0.25143545258665423,
+              "win_months": 79,
+              "win_months_of": 115
+            },
+            "switches": 54,
+            "rebalances": 114,
+            "turnover_total": 43.22967934994343,
+            "turnover_avg_month": 0.3759102552168994,
+            "cost_total": 0.04322967934994343,
+            "cost_drag": 0.04419385438132051,
+            "cash_months": 0,
+            "cash_months_of": 115,
+            "avg_cash_weight": 0.0,
+            "slots_histogram": {
+              "3": 115
+            },
+            "yearly_net": {
+              "2013": {
+                "return": 0.2377736768431058,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.2102575197457217,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.3965089080072721,
+                "months": 12
+              },
+              "2016": {
+                "return": 1.3140685966536783,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.40606276418220766,
+                "months": 12
+              },
+              "2018": {
+                "return": -0.006818658870782701,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.7902774038472407,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.931323453083674,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.36452490736346443,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.5463935450854509,
+                "months": 12
+              }
+            },
+            "yearly_gross": {
+              "2013": {
+                "return": 0.24175071581625307,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.21620876134552347,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.40166504712391093,
+                "months": 12
+              },
+              "2016": {
+                "return": 1.3200488994248167,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.4090802856066471,
+                "months": 12
+              },
+              "2018": {
+                "return": -0.0016940345325110462,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.8015438600618179,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.9373632621020089,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.370617233794168,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.5428760461945045,
+                "months": 12
+              }
+            }
+          },
+          "M3": {
+            "months": 115,
+            "gross": {
+              "end_value": 176622.6469579556,
+              "total_return": 16.66226469579556,
+              "cagr": 0.34935610941130224,
+              "max_drawdown": 0.48426577661810305,
+              "max_drawdown_excl_initial": 0.48426577661810305,
+              "sharpe": 1.2555044456463895,
+              "worst_month": -0.24211962108635848,
+              "best_month": 0.25150391001299105,
+              "win_months": 77,
+              "win_months_of": 115
+            },
+            "net": {
+              "end_value": 169556.79990361287,
+              "total_return": 15.955679990361286,
+              "cagr": 0.3436197219434305,
+              "max_drawdown": 0.48736485940779,
+              "max_drawdown_excl_initial": 0.48736485940779,
+              "sharpe": 1.239438395850419,
+              "worst_month": -0.2421873389748782,
+              "best_month": 0.25143545258665423,
+              "win_months": 77,
+              "win_months_of": 115
+            },
+            "switches": 54,
+            "rebalances": 114,
+            "turnover_total": 40.81362889157512,
+            "turnover_avg_month": 0.3549011207963054,
+            "cost_total": 0.040813628891575124,
+            "cost_drag": 0.04167244875085774,
+            "cash_months": 7,
+            "cash_months_of": 115,
+            "avg_cash_weight": 0.043478260869565216,
+            "slots_histogram": {
+              "0": 2,
+              "1": 4,
+              "2": 1,
+              "3": 108
+            },
+            "yearly_net": {
+              "2013": {
+                "return": 0.2377736768431058,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.2102575197457217,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.3965089080072721,
+                "months": 12
+              },
+              "2016": {
+                "return": 1.3140685966536783,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.40606276418220766,
+                "months": 12
+              },
+              "2018": {
+                "return": -0.006818658870782701,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.7497927487412543,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.931323453083674,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.36452490736346443,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.4560989632538145,
+                "months": 12
+              }
+            },
+            "yearly_gross": {
+              "2013": {
+                "return": 0.24175071581625307,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.21620876134552347,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.40166504712391093,
+                "months": 12
+              },
+              "2016": {
+                "return": 1.3200488994248167,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.4090802856066471,
+                "months": 12
+              },
+              "2018": {
+                "return": -0.0016940345325110462,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.7608412084165435,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.9373632621020089,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.370617233794168,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.45321623188675164,
+                "months": 12
+              }
+            }
+          }
+        }
+      },
+      "locked": {
+        "start": "2023-01",
+        "end": "2026-11",
+        "months": 47,
+        "results": {
+          "M2": {
+            "months": 47,
+            "gross": {
+              "end_value": 88304.19821654343,
+              "total_return": 7.830419821654344,
+              "cagr": 0.7439223901277161,
+              "max_drawdown": 0.2203010465829328,
+              "max_drawdown_excl_initial": 0.2203010465829328,
+              "sharpe": 1.730687160239813,
+              "worst_month": -0.15709188410585684,
+              "best_month": 0.4175563768983016,
+              "win_months": 31,
+              "win_months_of": 47
+            },
+            "net": {
+              "end_value": 87209.21971033365,
+              "total_return": 7.7209219710333645,
+              "cagr": 0.738375496401438,
+              "max_drawdown": 0.221041198842478,
+              "max_drawdown_excl_initial": 0.221041198842478,
+              "sharpe": 1.7218433513466054,
+              "worst_month": -0.15717139947912506,
+              "best_month": 0.4174884571801494,
+              "win_months": 31,
+              "win_months_of": 47
+            },
+            "switches": 14,
+            "rebalances": 46,
+            "turnover_total": 12.473685419983084,
+            "turnover_avg_month": 0.26539756212729965,
+            "cost_total": 0.012473685419983085,
+            "cost_drag": 0.012555765432218813,
+            "cash_months": 0,
+            "cash_months_of": 47,
+            "avg_cash_weight": 0.0,
+            "slots_histogram": {
+              "3": 47
+            },
+            "yearly_net": {
+              "2023": {
+                "return": 1.3424780716338778,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.9130029479852311,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.41210232186076023,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.3781771981259061,
+                "months": 11
+              }
+            },
+            "yearly_gross": {
+              "2023": {
+                "return": 1.35686889191595,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.9151503332371866,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.41740791468094685,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.38021964164091226,
+                "months": 11
+              }
+            }
+          },
+          "M3": {
+            "months": 47,
+            "gross": {
+              "end_value": 59694.92617412367,
+              "total_return": 4.969492617412367,
+              "cagr": 0.5780170145276322,
+              "max_drawdown": 0.22030104658293284,
+              "max_drawdown_excl_initial": 0.22030104658293284,
+              "sharpe": 1.4539542416649067,
+              "worst_month": -0.15709188410585684,
+              "best_month": 0.4175563768983016,
+              "win_months": 27,
+              "win_months_of": 47
+            },
+            "net": {
+              "end_value": 59084.37078539545,
+              "total_return": 4.908437078539545,
+              "cagr": 0.5738804161408371,
+              "max_drawdown": 0.22104119884247778,
+              "max_drawdown_excl_initial": 0.22104119884247778,
+              "sharpe": 1.4465686114452818,
+              "worst_month": -0.15717139947912506,
+              "best_month": 0.4174884571801494,
+              "win_months": 27,
+              "win_months_of": 47
+            },
+            "switches": 13,
+            "rebalances": 46,
+            "turnover_total": 10.277660650591471,
+            "turnover_avg_month": 0.21867363086364833,
+            "cost_total": 0.01027766065059147,
+            "cost_drag": 0.010333619206098765,
+            "cash_months": 4,
+            "cash_months_of": 47,
+            "avg_cash_weight": 0.07801418439716312,
+            "slots_histogram": {
+              "0": 3,
+              "1": 1,
+              "3": 43
+            },
+            "yearly_net": {
+              "2023": {
+                "return": 0.5870322358207516,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.9130029479852311,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.41210232186076023,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.3781771981259061,
+                "months": 11
+              }
+            },
+            "yearly_gross": {
+              "2023": {
+                "return": 0.593277752887778,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.9151503332371866,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.41740791468094685,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.38021964164091226,
+                "months": 11
+              }
+            }
+          }
+        }
+      },
+      "full": {
+        "start": "2013-06",
+        "end": "2026-11",
+        "months": 162,
+        "results": {
+          "M2": {
+            "months": 162,
+            "gross": {
+              "end_value": 1334045.840206683,
+              "total_return": 132.4045840206683,
+              "cagr": 0.4368785307402048,
+              "max_drawdown": 0.5688341881130775,
+              "max_drawdown_excl_initial": 0.5688341881130775,
+              "sharpe": 1.3362824862933658,
+              "worst_month": -0.24211962108635848,
+              "best_month": 0.4175563768983016,
+              "win_months": 110,
+              "win_months_of": 162
+            },
+            "net": {
+              "end_value": 1262974.5560521656,
+              "total_return": 125.29745560521656,
+              "cagr": 0.4310633497324019,
+              "max_drawdown": 0.5724688995267211,
+              "max_drawdown_excl_initial": 0.5724688995267211,
+              "sharpe": 1.3227231491747784,
+              "worst_month": -0.2421873389748782,
+              "best_month": 0.4174884571801494,
+              "win_months": 110,
+              "win_months_of": 162
+            },
+            "switches": 68,
+            "rebalances": 161,
+            "turnover_total": 54.72772521298071,
+            "turnover_avg_month": 0.3378254642776587,
+            "cost_total": 0.05472772521298071,
+            "cost_drag": 0.056272934251877293,
+            "cash_months": 0,
+            "cash_months_of": 162,
+            "avg_cash_weight": 0.0,
+            "slots_histogram": {
+              "3": 162
+            },
+            "yearly_net": {
+              "2013": {
+                "return": 0.2377736768431058,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.2102575197457217,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.3965089080072721,
+                "months": 12
+              },
+              "2016": {
+                "return": 1.3140685966536783,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.40606276418220766,
+                "months": 12
+              },
+              "2018": {
+                "return": -0.006818658870782701,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.7902774038472407,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.931323453083674,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.36452490736346443,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.5463935450854509,
+                "months": 12
+              },
+              "2023": {
+                "return": 1.3447657736038119,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.9130029479852311,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.41210232186076023,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.3781771981259061,
+                "months": 11
+              }
+            },
+            "yearly_gross": {
+              "2013": {
+                "return": 0.24175071581625307,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.21620876134552347,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.40166504712391093,
+                "months": 12
+              },
+              "2016": {
+                "return": 1.3200488994248167,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.4090802856066471,
+                "months": 12
+              },
+              "2018": {
+                "return": -0.0016940345325110462,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.8015438600618179,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.9373632621020089,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.370617233794168,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.5428760461945045,
+                "months": 12
+              },
+              "2023": {
+                "return": 1.35686889191595,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.9151503332371866,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.41740791468094685,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.38021964164091226,
+                "months": 11
+              }
+            }
+          },
+          "M3": {
+            "months": 162,
+            "gross": {
+              "end_value": 1054347.587083347,
+              "total_return": 104.4347587083347,
+              "cagr": 0.4120518771321302,
+              "max_drawdown": 0.4844391004257474,
+              "max_drawdown_excl_initial": 0.4844391004257474,
+              "sharpe": 1.3140215928696426,
+              "worst_month": -0.24211962108635848,
+              "best_month": 0.4175563768983016,
+              "win_months": 104,
+              "win_months_of": 162
+            },
+            "net": {
+              "end_value": 1001815.6834690166,
+              "total_return": 99.18156834690166,
+              "cagr": 0.4067162542567,
+              "max_drawdown": 0.48770796265339544,
+              "max_drawdown_excl_initial": 0.48770796265339544,
+              "sharpe": 1.301052285842582,
+              "worst_month": -0.2421873389748782,
+              "best_month": 0.4174884571801494,
+              "win_months": 104,
+              "win_months_of": 162
+            },
+            "switches": 67,
+            "rebalances": 161,
+            "turnover_total": 51.09128954216659,
+            "turnover_avg_month": 0.3153783305072012,
+            "cost_total": 0.051091289542166594,
+            "cost_drag": 0.052436695173733616,
+            "cash_months": 11,
+            "cash_months_of": 162,
+            "avg_cash_weight": 0.05349794238683128,
+            "slots_histogram": {
+              "0": 5,
+              "1": 5,
+              "2": 1,
+              "3": 151
+            },
+            "yearly_net": {
+              "2013": {
+                "return": 0.2377736768431058,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.2102575197457217,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.3965089080072721,
+                "months": 12
+              },
+              "2016": {
+                "return": 1.3140685966536783,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.40606276418220766,
+                "months": 12
+              },
+              "2018": {
+                "return": -0.006818658870782701,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.7497927487412543,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.931323453083674,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.36452490736346443,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.4560989632538145,
+                "months": 12
+              },
+              "2023": {
+                "return": 0.5870322358207516,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.9130029479852311,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.41210232186076023,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.3781771981259061,
+                "months": 11
+              }
+            },
+            "yearly_gross": {
+              "2013": {
+                "return": 0.24175071581625307,
+                "months": 7
+              },
+              "2014": {
+                "return": 0.21620876134552347,
+                "months": 12
+              },
+              "2015": {
+                "return": 0.40166504712391093,
+                "months": 12
+              },
+              "2016": {
+                "return": 1.3200488994248167,
+                "months": 12
+              },
+              "2017": {
+                "return": 0.4090802856066471,
+                "months": 12
+              },
+              "2018": {
+                "return": -0.0016940345325110462,
+                "months": 12
+              },
+              "2019": {
+                "return": 0.7608412084165435,
+                "months": 12
+              },
+              "2020": {
+                "return": 0.9373632621020089,
+                "months": 12
+              },
+              "2021": {
+                "return": 0.370617233794168,
+                "months": 12
+              },
+              "2022": {
+                "return": -0.45321623188675164,
+                "months": 12
+              },
+              "2023": {
+                "return": 0.593277752887778,
+                "months": 12
+              },
+              "2024": {
+                "return": 0.9151503332371866,
+                "months": 12
+              },
+              "2025": {
+                "return": 0.41740791468094685,
+                "months": 12
+              },
+              "2026": {
+                "return": 0.38021964164091226,
+                "months": 11
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "reconciliation_muse": {
+    "muse": {
+      "start": "2022-01",
+      "end": "2026-12",
+      "months": 60,
+      "results": {
+        "M1": {
+          "months": 60,
+          "gross": {
+            "end_value": 27307.714958429573,
+            "total_return": 1.7307714958429572,
+            "cagr": 0.22252309486874244,
+            "max_drawdown": 0.6055563721720395,
+            "max_drawdown_excl_initial": 0.5031909353439766,
+            "sharpe": 0.598936727398332,
+            "worst_month": -0.3202740104115295,
+            "best_month": 0.7425650248110034,
+            "win_months": 27,
+            "win_months_of": 60
+          },
+          "net": {
+            "end_value": 26104.943496473796,
+            "total_return": 1.6104943496473796,
+            "cagr": 0.21155895375670264,
+            "max_drawdown": 0.6090937646963169,
+            "max_drawdown_excl_initial": 0.5071535003336144,
+            "sharpe": 0.5837462776013639,
+            "worst_month": -0.32163346239070645,
+            "best_month": 0.7390798947613815,
+            "win_months": 27,
+            "win_months_of": 60
+          },
+          "switches": 22,
+          "rebalances": 59,
+          "turnover_total": 45.0,
+          "turnover_avg_month": 0.75,
+          "cost_total": 0.045,
+          "cost_drag": 0.04607447099505291,
+          "cash_months": 0,
+          "cash_months_of": 60,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "1": 60
+          },
+          "yearly_net": {
+            "2022": {
+              "return": -0.609093764696317,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.6394691952743008,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.6014441936272883,
+              "months": 12
+            },
+            "2025": {
+              "return": -0.1393438111484584,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.8356592058712704,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2022": {
+              "return": -0.6055563721720396,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.6553695694994195,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.614320062074809,
+              "months": 12
+            },
+            "2025": {
+              "return": -0.12719764974584669,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.8504182006232164,
+              "months": 12
+            }
+          }
+        },
+        "M2": {
+          "months": 60,
+          "gross": {
+            "end_value": 40561.73458507795,
+            "total_return": 3.0561734585077955,
+            "cagr": 0.32319333237026204,
+            "max_drawdown": 0.42762196837337285,
+            "max_drawdown_excl_initial": 0.3422926810402145,
+            "sharpe": 0.929749580655324,
+            "worst_month": -0.17242394314498638,
+            "best_month": 0.4175563768983016,
+            "win_months": 37,
+            "win_months_of": 60
+          },
+          "net": {
+            "end_value": 39485.22224660264,
+            "total_return": 2.9485222246602643,
+            "cagr": 0.3160940247307509,
+            "max_drawdown": 0.4306133947838166,
+            "max_drawdown_excl_initial": 0.345075140104169,
+            "sharpe": 0.9150116899304712,
+            "worst_month": -0.17297566051622304,
+            "best_month": 0.4174884571801494,
+            "win_months": 37,
+            "win_months_of": 60
+          },
+          "switches": 34,
+          "rebalances": 59,
+          "turnover_total": 26.888747207550466,
+          "turnover_avg_month": 0.44814578679250777,
+          "cost_total": 0.026888747207550464,
+          "cost_drag": 0.027263676819444305,
+          "cash_months": 0,
+          "cash_months_of": 60,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "3": 60
+          },
+          "yearly_net": {
+            "2022": {
+              "return": -0.43061339478381666,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.1894964505934844,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.779779242598315,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1396106567347617,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5615664010507349,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2022": {
+              "return": -0.42762196837337285,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.1979326454733044,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.7874370780006406,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.14823958025649886,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5709266484466087,
+              "months": 12
+            }
+          }
+        },
+        "M3": {
+          "months": 60,
+          "gross": {
+            "end_value": 37343.22323675837,
+            "total_return": 2.734322323675837,
+            "cagr": 0.30149456896012117,
+            "max_drawdown": 0.30095611503981906,
+            "max_drawdown_excl_initial": 0.21123125363873851,
+            "sharpe": 0.9223242114680796,
+            "worst_month": -0.17242394314498638,
+            "best_month": 0.4175563768983016,
+            "win_months": 32,
+            "win_months_of": 60
+          },
+          "net": {
+            "end_value": 36387.030403194825,
+            "total_return": 2.6387030403194824,
+            "cagr": 0.29476014542681983,
+            "max_drawdown": 0.3037699328050908,
+            "max_drawdown_excl_initial": 0.21309961328515012,
+            "sharpe": 0.9070755198562019,
+            "worst_month": -0.17297566051622304,
+            "best_month": 0.4174884571801494,
+            "win_months": 32,
+            "win_months_of": 60
+          },
+          "switches": 35,
+          "rebalances": 59,
+          "turnover_total": 25.929841167673388,
+          "turnover_avg_month": 0.4321640194612231,
+          "cost_total": 0.025929841167673388,
+          "cost_drag": 0.026278397081823668,
+          "cash_months": 12,
+          "cash_months_of": 60,
+          "avg_cash_weight": 0.17777777777777776,
+          "slots_histogram": {
+            "0": 9,
+            "1": 2,
+            "2": 1,
+            "3": 48
+          },
+          "yearly_net": {
+            "2022": {
+              "return": -0.3037699328050908,
+              "months": 12
+            },
+            "2023": {
+              "return": 0.7881615507446476,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.779779242598315,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.05162401027106367,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5615664010507349,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2022": {
+              "return": -0.300956115039819,
+              "months": 12
+            },
+            "2023": {
+              "return": 0.7943576834530495,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.7874370780006406,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.06025827752507418,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.5709266484466087,
+              "months": 12
+            }
+          }
+        },
+        "M4": {
+          "months": 60,
+          "gross": {
+            "end_value": 31086.710954893002,
+            "total_return": 2.1086710954893,
+            "cagr": 0.254627940500022,
+            "max_drawdown": 0.45316671737873687,
+            "max_drawdown_excl_initial": 0.4037790510096635,
+            "sharpe": 0.8957321156452892,
+            "worst_month": -0.16220268965701332,
+            "best_month": 0.23390218632561605,
+            "win_months": 36,
+            "win_months_of": 60
+          },
+          "net": {
+            "end_value": 30941.29452941417,
+            "total_return": 2.094129452941417,
+            "cagr": 0.2534519663462076,
+            "max_drawdown": 0.45402570723358365,
+            "max_drawdown_excl_initial": 0.40411974093150066,
+            "sharpe": 0.8925300555616809,
+            "worst_month": -0.16223809536848754,
+            "best_month": 0.2338551240631963,
+            "win_months": 36,
+            "win_months_of": 60
+          },
+          "switches": 0,
+          "rebalances": 59,
+          "turnover_total": 4.688109088180379,
+          "turnover_avg_month": 0.078135151469673,
+          "cost_total": 0.00468810908818038,
+          "cost_drag": 0.004699752472883567,
+          "cash_months": 0,
+          "cash_months_of": 60,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "7": 60
+          },
+          "yearly_net": {
+            "2022": {
+              "return": -0.4164492663360757,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.0310921659805294,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.4973408879724488,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.4282550243607788,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.22068549723218278,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2022": {
+              "return": -0.4154103631371072,
+              "months": 12
+            },
+            "2023": {
+              "return": 1.0323511773008285,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.49821143915085875,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.4293718734993095,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.2218181402038517,
+              "months": 12
+            }
+          }
+        },
+        "M5": {
+          "months": 60,
+          "gross": {
+            "end_value": 16658.96944816424,
+            "total_return": 0.665896944816424,
+            "cagr": 0.10746402218264217,
+            "max_drawdown": 0.239271638279539,
+            "max_drawdown_excl_initial": 0.20246983805143276,
+            "sharpe": 0.7387824391536348,
+            "worst_month": -0.09244571783845734,
+            "best_month": 0.10505266672306868,
+            "win_months": 37,
+            "win_months_of": 60
+          },
+          "net": {
+            "end_value": 16642.31047871608,
+            "total_return": 0.664231047871608,
+            "cagr": 0.10724244072788847,
+            "max_drawdown": 0.2400323666412597,
+            "max_drawdown_excl_initial": 0.20246983805143298,
+            "sharpe": 0.7371848615528644,
+            "worst_month": -0.09244571783845734,
+            "best_month": 0.10505266672306868,
+            "win_months": 37,
+            "win_months_of": 60
+          },
+          "switches": 0,
+          "rebalances": 59,
+          "turnover_total": 1.0,
+          "turnover_avg_month": 0.016666666666666666,
+          "cost_total": 0.001,
+          "cost_drag": 0.0010010010010006454,
+          "cash_months": 0,
+          "cash_months_of": 60,
+          "avg_cash_weight": 0.0,
+          "slots_histogram": {
+            "1": 60
+          },
+          "yearly_net": {
+            "2022": {
+              "return": -0.18257186881148502,
+              "months": 12
+            },
+            "2023": {
+              "return": 0.2617579421349683,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.24886468636765513,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1771905914343057,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.09755381964209486,
+              "months": 12
+            }
+          },
+          "yearly_gross": {
+            "2022": {
+              "return": -0.1817536224339189,
+              "months": 12
+            },
+            "2023": {
+              "return": 0.2617579421349683,
+              "months": 12
+            },
+            "2024": {
+              "return": 0.24886468636765513,
+              "months": 12
+            },
+            "2025": {
+              "return": 0.1771905914343057,
+              "months": 12
+            },
+            "2026": {
+              "return": 0.09755381964209486,
+              "months": 12
+            }
+          }
+        }
+      }
+    }
+  },
+  "qqq_reference_muse_window": {
+    "months": 60,
+    "gross": {
+      "end_value": 17640.420724098232,
+      "total_return": 0.7640420724098231,
+      "cagr": 0.12021604225367,
+      "max_drawdown": 0.3257701179999176,
+      "max_drawdown_excl_initial": 0.26114199931113524,
+      "sharpe": 0.6426548555890196,
+      "worst_month": -0.13595738122015333,
+      "best_month": 0.15690077903460176,
+      "win_months": 35,
+      "win_months_of": 60
+    },
+    "net": {
+      "end_value": 17640.420724098232,
+      "total_return": 0.7640420724098231,
+      "cagr": 0.12021604225367,
+      "max_drawdown": 0.3257701179999176,
+      "max_drawdown_excl_initial": 0.26114199931113524,
+      "sharpe": 0.6426548555890196,
+      "worst_month": -0.13595738122015333,
+      "best_month": 0.15690077903460176,
+      "win_months": 35,
+      "win_months_of": 60
+    },
+    "switches": 0,
+    "rebalances": 59,
+    "turnover_total": 0.0,
+    "turnover_avg_month": 0.0,
+    "cost_total": 0.0,
+    "cost_drag": 0.0,
+    "cash_months": 0,
+    "cash_months_of": 60,
+    "avg_cash_weight": 0.0,
+    "slots_histogram": {
+      "1": 60
+    },
+    "yearly_net": {
+      "2022": {
+        "return": -0.32577011799991773,
+        "months": 12
+      },
+      "2023": {
+        "return": 0.548555832989424,
+        "months": 12
+      },
+      "2024": {
+        "return": 0.2557827202290375,
+        "months": 12
+      },
+      "2025": {
+        "return": 0.2077255839242973,
+        "months": 12
+      },
+      "2026": {
+        "return": 0.11401568266908035,
+        "months": 12
+      }
+    },
+    "yearly_gross": {
+      "2022": {
+        "return": -0.32577011799991773,
+        "months": 12
+      },
+      "2023": {
+        "return": 0.548555832989424,
+        "months": 12
+      },
+      "2024": {
+        "return": 0.2557827202290375,
+        "months": 12
+      },
+      "2025": {
+        "return": 0.2077255839242973,
+        "months": 12
+      },
+      "2026": {
+        "return": 0.11401568266908035,
+        "months": 12
+      }
+    }
+  }
+}
