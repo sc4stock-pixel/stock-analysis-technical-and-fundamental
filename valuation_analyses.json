@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-27T04:20:00Z",
+  "analyses": {
+    "1810.HK": {
+      "symbol": "1810.HK",
+      "name": "Xiaomi",
+      "analyst": "Muse",
+      "status": "awaiting-analysis",
+      "analysedAt": null,
+      "basedOnPeriod": null,
+      "staleAfterDays": 120,
+      "steps": {},
+      "note": "Pilot slot (issue #95). Muse supplies the 6-step analysis content as data; every figure must carry source + asOf. Schema and refresh contract: docs/valuation-framework-data.md."
+    }
+  }
+}
