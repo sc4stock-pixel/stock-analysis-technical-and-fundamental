@@ -1,17 +1,640 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27T04:20:00Z",
+  "updated": "2026-12-28T02:30:00Z",
   "analyses": {
     "1810.HK": {
       "symbol": "1810.HK",
       "name": "Xiaomi",
       "analyst": "Muse",
-      "status": "awaiting-analysis",
-      "analysedAt": null,
-      "basedOnPeriod": null,
+      "status": "complete",
+      "analysedAt": "2026-12-28",
+      "basedOnPeriod": {
+        "label": "Q3 2026",
+        "endDate": "2026-09-30"
+      },
       "staleAfterDays": 120,
-      "steps": {},
-      "note": "Pilot slot (issue #95). Muse supplies the 6-step analysis content as data; every figure must carry source + asOf. Schema and refresh contract: docs/valuation-framework-data.md."
+      "steps": {
+        "history": {
+          "asOf": "2026-12-28",
+          "years": [
+            {
+              "fiscalYear": "FY2021",
+              "endDate": "2021-12-31",
+              "figures": {
+                "revenue": {
+                  "value": 328309145000,
+                  "unit": "RMB",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6",
+                  "asOf": "2025-04-24"
+                },
+                "grossMargin": {
+                  "value": 17.7,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — gross profit / revenue, computed by Muse",
+                  "asOf": "2025-04-24"
+                },
+                "operatingMargin": {
+                  "value": 7.9,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — operating profit / revenue, computed by Muse (includes fair-value gains/losses)",
+                  "asOf": "2025-04-24"
+                },
+                "fcf": {
+                  "value": 2616000000,
+                  "unit": "RMB",
+                  "source": "Morningstar Xiaomi cash-flow series (secondary; OCF cross-checked to HKEX filings FY2023-FY2025) — FCF = operating cash flow minus purchases of property, plant and equipment, computed by Muse",
+                  "asOf": "2026-12-28"
+                },
+                "roe": {
+                  "value": 14.8,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — profit attributable to owners / average equity attributable to owners, computed by Muse",
+                  "asOf": "2025-04-24"
+                }
+              }
+            },
+            {
+              "fiscalYear": "FY2022",
+              "endDate": "2022-12-31",
+              "figures": {
+                "revenue": {
+                  "value": 280044016000,
+                  "unit": "RMB",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6",
+                  "asOf": "2025-04-24"
+                },
+                "grossMargin": {
+                  "value": 17.0,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — gross profit / revenue, computed by Muse",
+                  "asOf": "2025-04-24"
+                },
+                "operatingMargin": {
+                  "value": 1.0,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — operating profit / revenue, computed by Muse (includes fair-value gains/losses)",
+                  "asOf": "2025-04-24"
+                },
+                "fcf": {
+                  "value": -10189000000,
+                  "unit": "RMB",
+                  "source": "Morningstar Xiaomi cash-flow series (secondary; OCF cross-checked to HKEX filings FY2023-FY2025) — FCF = operating cash flow minus purchases of property, plant and equipment, computed by Muse",
+                  "asOf": "2026-12-28"
+                },
+                "roe": {
+                  "value": 1.8,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — profit attributable to owners / average equity attributable to owners, computed by Muse",
+                  "asOf": "2025-04-24"
+                }
+              }
+            },
+            {
+              "fiscalYear": "FY2023",
+              "endDate": "2023-12-31",
+              "figures": {
+                "revenue": {
+                  "value": 270970141000,
+                  "unit": "RMB",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6",
+                  "asOf": "2025-04-24"
+                },
+                "grossMargin": {
+                  "value": 21.2,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — gross profit / revenue, computed by Muse",
+                  "asOf": "2025-04-24"
+                },
+                "operatingMargin": {
+                  "value": 7.4,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — operating profit / revenue, computed by Muse (includes fair-value gains/losses)",
+                  "asOf": "2025-04-24"
+                },
+                "fcf": {
+                  "value": 35032000000,
+                  "unit": "RMB",
+                  "source": "Morningstar Xiaomi cash-flow series (secondary; OCF cross-checked to HKEX filings FY2023-FY2025) — FCF = operating cash flow minus purchases of property, plant and equipment, computed by Muse",
+                  "asOf": "2026-12-28"
+                },
+                "roe": {
+                  "value": 11.4,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — profit attributable to owners / average equity attributable to owners, computed by Muse",
+                  "asOf": "2025-04-24"
+                }
+              }
+            },
+            {
+              "fiscalYear": "FY2024",
+              "endDate": "2024-12-31",
+              "figures": {
+                "revenue": {
+                  "value": 365906350000,
+                  "unit": "RMB",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6",
+                  "asOf": "2025-04-24"
+                },
+                "grossMargin": {
+                  "value": 20.9,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — gross profit / revenue, computed by Muse",
+                  "asOf": "2025-04-24"
+                },
+                "operatingMargin": {
+                  "value": 6.7,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — operating profit / revenue, computed by Muse (includes fair-value gains/losses)",
+                  "asOf": "2025-04-24"
+                },
+                "fcf": {
+                  "value": 32000000000,
+                  "unit": "RMB",
+                  "source": "Morningstar Xiaomi cash-flow series (secondary; OCF cross-checked to HKEX filings FY2023-FY2025) — FCF = operating cash flow minus purchases of property, plant and equipment, computed by Muse",
+                  "asOf": "2026-12-28"
+                },
+                "roe": {
+                  "value": 13.4,
+                  "unit": "pct",
+                  "source": "Xiaomi 2024 Annual Report (HKEX filing 2025-04-24), Five-Year Financial Summary p.6 — profit attributable to owners / average equity attributable to owners, computed by Muse",
+                  "asOf": "2025-04-24"
+                }
+              }
+            },
+            {
+              "fiscalYear": "FY2025",
+              "endDate": "2025-12-31",
+              "figures": {
+                "revenue": {
+                  "value": 457286687000,
+                  "unit": "RMB",
+                  "source": "Xiaomi Annual Results Announcement FY2025 (HKEX filing 2026-03-24), Consolidated Income Statement",
+                  "asOf": "2026-03-24"
+                },
+                "grossMargin": {
+                  "value": 22.3,
+                  "unit": "pct",
+                  "source": "Xiaomi Annual Results Announcement FY2025 (HKEX filing 2026-03-24), Consolidated Income Statement — gross profit / revenue, computed by Muse",
+                  "asOf": "2026-03-24"
+                },
+                "operatingMargin": {
+                  "value": 10.5,
+                  "unit": "pct",
+                  "source": "Xiaomi Annual Results Announcement FY2025 (HKEX filing 2026-03-24), Consolidated Income Statement — operating profit / revenue, computed by Muse (includes fair-value gains/losses)",
+                  "asOf": "2026-03-24"
+                },
+                "fcf": {
+                  "value": 21373000000,
+                  "unit": "RMB",
+                  "source": "Morningstar Xiaomi cash-flow series (secondary; OCF cross-checked to HKEX filings FY2023-FY2025) — FCF = operating cash flow minus purchases of property, plant and equipment, computed by Muse",
+                  "asOf": "2026-12-28"
+                },
+                "roe": {
+                  "value": 18.3,
+                  "unit": "pct",
+                  "source": "Xiaomi Annual Results Announcement FY2025 (HKEX filing 2026-03-24), Consolidated Income Statement — profit attributable to owners / average equity attributable to owners, computed by Muse",
+                  "asOf": "2026-03-24"
+                }
+              }
+            }
+          ],
+          "note": "Margins and ROE computed by Muse from filing line items; FCF = operating cash flow minus purchases of property, plant and equipment (excludes intangible/land-use purchases in Xiaomi's broader capex table). See REPORT.md."
+        },
+        "drivers": {
+          "asOf": "2026-12-28",
+          "items": [
+            {
+              "name": "Smartphone ASP vs memory cost",
+              "detail": "Record ASP from premium mix cushions volume loss, but memory cost keeps handset gross margin in single digits; management expects memory prices to stay high into next year",
+              "figure": {
+                "value": 9.2,
+                "unit": "pct",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — smartphone gross margin Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-11-24"
+            },
+            {
+              "name": "NEV scale vs segment loss",
+              "detail": "Deliveries held above the hundred-thousand quarterly mark with SkyNomad ramp, but the NEV/AI segment is loss-making again after a profitable year; no delivery target or break-even date given for next year",
+              "figure": {
+                "value": -3400000000,
+                "unit": "RMB",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — NEV, AI and other new initiatives operating loss Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-11-24"
+            },
+            {
+              "name": "IoT installed base",
+              "detail": "Connected devices at a record high support IoT revenue resilience and cross-sell into appliances, wearables and tablets",
+              "figure": {
+                "value": 21.7,
+                "unit": "pct",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — IoT and lifestyle gross margin Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-11-24"
+            },
+            {
+              "name": "Internet services margin",
+              "detail": "High-margin advertising and services on a record MAU base is the group's steadiest profit pool",
+              "figure": {
+                "value": 73.8,
+                "unit": "pct",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — internet services gross margin Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-11-24"
+            },
+            {
+              "name": "Cash pile and buyback",
+              "detail": "Large cash resources fund EV/AI investment and an enlarged buyback, partly offsetting share-based dilution",
+              "figure": {
+                "value": 196900000000,
+                "unit": "RMB",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — cash resources at Sep 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-11-24"
+            }
+          ]
+        },
+        "cases": {
+          "asOf": "2026-12-28",
+          "bear": {
+            "valuePerShare": {
+              "value": 14.48,
+              "unit": "HKD",
+              "source": "Muse bear case model 2026-12-28 (FY2028E adjusted earnings, see REPORT.md arithmetic)",
+              "asOf": "2026-12-28"
+            },
+            "assumptions": [
+              {
+                "label": "Revenue CAGR FY2025-FY2028",
+                "text": "Three-year revenue compound growth from the FY2025 base",
+                "figure": {
+                  "value": 3.0,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Adjusted net margin FY2028E",
+                "text": "Adjusted net profit as share of revenue in the exit year",
+                "figure": {
+                  "value": 5.5,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Exit P/E on FY2028E adjusted earnings",
+                "text": "Multiple applied to exit-year adjusted earnings",
+                "figure": {
+                  "value": 14.0,
+                  "unit": "x",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Discount rate",
+                "text": "Exit value discounted back two years to Dec 2026",
+                "figure": {
+                  "value": 10.0,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "FX HKD per RMB",
+                "text": "Held flat at the late-Dec 2026 rate; share count held flat at latest monthly-return level (see report)",
+                "figure": {
+                  "value": 1.1723,
+                  "unit": "x",
+                  "source": "ExchangeRates247 CNY/HKD 2026-12-24",
+                  "asOf": "2026-12-24"
+                }
+              }
+            ]
+          },
+          "base": {
+            "valuePerShare": {
+              "value": 29.27,
+              "unit": "HKD",
+              "source": "Muse base case model 2026-12-28 (FY2028E adjusted earnings, see REPORT.md arithmetic)",
+              "asOf": "2026-12-28"
+            },
+            "assumptions": [
+              {
+                "label": "Revenue CAGR FY2025-FY2028",
+                "text": "Three-year revenue compound growth from the FY2025 base",
+                "figure": {
+                  "value": 8.0,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Adjusted net margin FY2028E",
+                "text": "Adjusted net profit as share of revenue in the exit year",
+                "figure": {
+                  "value": 7.5,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Exit P/E on FY2028E adjusted earnings",
+                "text": "Multiple applied to exit-year adjusted earnings",
+                "figure": {
+                  "value": 18.0,
+                  "unit": "x",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Discount rate",
+                "text": "Exit value discounted back two years to Dec 2026",
+                "figure": {
+                  "value": 10.0,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "FX HKD per RMB",
+                "text": "Held flat at the late-Dec 2026 rate; share count held flat at latest monthly-return level (see report)",
+                "figure": {
+                  "value": 1.1723,
+                  "unit": "x",
+                  "source": "ExchangeRates247 CNY/HKD 2026-12-24",
+                  "asOf": "2026-12-24"
+                }
+              }
+            ]
+          },
+          "bull": {
+            "valuePerShare": {
+              "value": 50.54,
+              "unit": "HKD",
+              "source": "Muse bull case model 2026-12-28 (FY2028E adjusted earnings, see REPORT.md arithmetic)",
+              "asOf": "2026-12-28"
+            },
+            "assumptions": [
+              {
+                "label": "Revenue CAGR FY2025-FY2028",
+                "text": "Three-year revenue compound growth from the FY2025 base",
+                "figure": {
+                  "value": 12.0,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Adjusted net margin FY2028E",
+                "text": "Adjusted net profit as share of revenue in the exit year",
+                "figure": {
+                  "value": 9.5,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Exit P/E on FY2028E adjusted earnings",
+                "text": "Multiple applied to exit-year adjusted earnings",
+                "figure": {
+                  "value": 22.0,
+                  "unit": "x",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "Discount rate",
+                "text": "Exit value discounted back two years to Dec 2026",
+                "figure": {
+                  "value": 10.0,
+                  "unit": "pct",
+                  "source": "Muse assumption 2026-12-28",
+                  "asOf": "2026-12-28"
+                }
+              },
+              {
+                "label": "FX HKD per RMB",
+                "text": "Held flat at the late-Dec 2026 rate; share count held flat at latest monthly-return level (see report)",
+                "figure": {
+                  "value": 1.1723,
+                  "unit": "x",
+                  "source": "ExchangeRates247 CNY/HKD 2026-12-24",
+                  "asOf": "2026-12-24"
+                }
+              }
+            ]
+          },
+          "note": "Present values at Dec 2026: FY2028E adjusted earnings x exit P/E, converted at flat FX, divided by latest issued shares, discounted two years. Arithmetic in REPORT.md."
+        },
+        "impliedGrowth": {
+          "asOf": "2026-12-28",
+          "price": {
+            "value": 25.28,
+            "unit": "HKD",
+            "source": "HKEX close via etnet / stockanalysis.com 2026-12-24",
+            "asOf": "2026-12-24"
+          },
+          "impliedGrowth": {
+            "value": 1.6,
+            "unit": "pct",
+            "source": "Muse reverse model 2026-12-28 — implied revenue CAGR FY2025-FY2028",
+            "asOf": "2026-12-28"
+          },
+          "historical": [
+            {
+              "label": "Revenue CAGR FY2020-FY2025",
+              "figure": {
+                "value": 13.2,
+                "unit": "pct",
+                "source": "Muse computed from Xiaomi FY2020 and FY2025 filing revenue",
+                "asOf": "2026-12-28"
+              }
+            },
+            {
+              "label": "Revenue CAGR FY2021-FY2025",
+              "figure": {
+                "value": 8.6,
+                "unit": "pct",
+                "source": "Muse computed from Xiaomi FY2021 and FY2025 filing revenue",
+                "asOf": "2026-12-28"
+              }
+            },
+            {
+              "label": "Revenue growth FY2025",
+              "figure": {
+                "value": 25.0,
+                "unit": "pct",
+                "source": "Xiaomi Annual Results Announcement FY2025 (HKEX filing 2026-03-24)",
+                "asOf": "2025-12-31"
+              }
+            },
+            {
+              "label": "Revenue growth 9M 2026",
+              "figure": {
+                "value": -7.4,
+                "unit": "pct",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+                "asOf": "2026-09-30"
+              }
+            }
+          ],
+          "method": "Reverse model: market cap at the Dec close, grown two years at the discount rate, divided by an exit P/E on FY2028E adjusted earnings and a normalised adjusted net margin, gives the FY2028 revenue the price already assumes; implied growth is its CAGR from FY2025. Assumptions in REPORT.md.",
+          "source": "Muse model 2026-12-28; price, shares and FX as cited in REPORT.md"
+        },
+        "requiredReturn": {
+          "asOf": "2026-12-28",
+          "targetReturn": {
+            "value": 15,
+            "unit": "pct",
+            "source": "Framework target (approved 2026-12-25)",
+            "asOf": "2026-12-25"
+          },
+          "horizonYears": {
+            "value": 5,
+            "unit": "yrs",
+            "source": "Framework target (approved 2026-12-25)",
+            "asOf": "2026-12-25"
+          },
+          "requiredGrowth": {
+            "value": 18.9,
+            "unit": "pct",
+            "source": "Muse model 2026-12-28 — required adjusted-earnings CAGR from TTM to exit year",
+            "asOf": "2026-12-28"
+          },
+          "requiredExitMultiple": {
+            "value": 20.0,
+            "unit": "x",
+            "source": "Muse assumption 2026-12-28 — exit P/E paired with required growth",
+            "asOf": "2026-12-28"
+          },
+          "currentMultiple": {
+            "value": 23.6,
+            "unit": "x",
+            "source": "Muse computed 2026-12-28 — price / TTM adjusted EPS at flat FX and latest shares",
+            "asOf": "2026-12-24"
+          },
+          "method": "Price compounded at the target return over the horizon, divided by the assumed exit P/E, gives required exit-year adjusted earnings; required growth is its CAGR from TTM adjusted earnings. Flat FX and share count. Arithmetic in REPORT.md.",
+          "source": "Muse model 2026-12-28"
+        },
+        "postEarnings": {
+          "period": {
+            "label": "Q3 2026",
+            "endDate": "2026-09-30"
+          },
+          "updatedAt": "2026-12-28",
+          "broke": [
+            {
+              "text": "Adjusted net profit fell sharply year on year as memory costs and EV losses bit",
+              "figure": {
+                "value": -56.8,
+                "unit": "pct",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — adjusted net profit YoY Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-11-24"
+            },
+            {
+              "text": "Smartphone gross margin compressed versus a year earlier despite record ASP",
+              "figure": {
+                "value": 9.2,
+                "unit": "pct",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — smartphone gross margin Q3 2026 (prior year computed from segment cost)",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-11-24"
+            },
+            {
+              "text": "NEV/AI segment swung back to an operating loss; management gave no delivery target or break-even date for next year",
+              "figure": {
+                "value": -3400000000,
+                "unit": "RMB",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — segment operating loss Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-11-24"
+            },
+            {
+              "text": "Memory prices expected to stay high through the first half of next year, per management on the call",
+              "figure": null,
+              "source": "Xiaomi Q3 2026 earnings call 2026-11-24, via GuruFocus call highlights",
+              "asOf": "2026-11-24"
+            }
+          ],
+          "holds": [
+            {
+              "text": "Revenue held above the hundred-billion quarterly level despite the downturn",
+              "figure": {
+                "value": 107239500000,
+                "unit": "RMB",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — revenue Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-09-30"
+            },
+            {
+              "text": "Smartphone ASP at a record high on premium mix",
+              "figure": {
+                "value": 1486.1,
+                "unit": "RMB",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — smartphone ASP Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-09-30"
+            },
+            {
+              "text": "Internet services gross margin stayed in the seventies",
+              "figure": {
+                "value": 73.8,
+                "unit": "pct",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — internet services gross margin Q3 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-09-30"
+            },
+            {
+              "text": "Cash resources remained very large, funding buyback and EV/AI spend",
+              "figure": {
+                "value": 196900000000,
+                "unit": "RMB",
+                "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24) — cash resources Sep 2026",
+                "asOf": "2026-09-30"
+              },
+              "source": "Xiaomi Q3 2026 Results Announcement (HKEX filing 2026-11-24)",
+              "asOf": "2026-09-30"
+            }
+          ]
+        }
+      },
+      "note": "Pilot analysis by Muse 2026-12-28. Every figure sourced; model assumptions labelled as Muse assumptions. Audit trail: REPORT.md alongside this file in workspace (not committed)."
     }
   }
 }
