@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-28T03:00:00Z",
+  "staleAfterDays": 45,
+  "points": [],
+  "note": "Seeded empty (issue #97). Muse supplies the first monthly point after 31 Dec 2026 closes — Kestrel does not compute holdings or NAV. Schema and refresh contract: docs/momentum-paper-track-data.md."
+}
