@@ -1,5 +1,6 @@
 "use client";
 import { useState, useCallback, useRef, useEffect } from "react";
+import Link from "next/link";
 import { AppConfig, StockAnalysisResult } from "@/types";
 import { MacroData, HKMacroData } from "@/lib/macro-types";
 import { DEFAULT_CONFIG } from "@/lib/config";
@@ -434,6 +435,11 @@ export default function Dashboard() {
           )}
         </div>
         <div className="flex items-center gap-2">
+          <Link href="/paper-track"
+            title="Momentum M2 vs M4 paper track (separate page)"
+            className="px-3 py-1.5 text-xs border border-[#1e2d4a] text-[#6b85a0] hover:border-[#00d4ff] hover:text-[#00d4ff] rounded transition-all">
+            📊 PAPER TRACK
+          </Link>
           <button onClick={() => setShowConfig(!showConfig)}
             className="px-3 py-1.5 text-xs border border-[#1e2d4a] text-[#6b85a0] hover:border-[#00d4ff] hover:text-[#00d4ff] rounded transition-all">
             {showConfig ? "▲ HIDE CONFIG" : "▼ CONFIG"}
