@@ -1,8 +1,1389 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-28T03:00:00Z",
+  "updated": "2026-12-28T08:41:00Z",
   "staleAfterDays": 45,
   "points": [],
-  "historicalPoints": [],
-  "note": "Seeded empty (issue #97; historicalPoints added by issue #99). Muse supplies the historical backtest months (Jan 2025 → Dec 2026, Dec 2024 baseline) and the first live monthly point after 31 Dec 2026 closes — Kestrel does not compute holdings or NAV. Schema and refresh contract: docs/momentum-paper-track-data.md."
+  "historicalPoints": [
+    {
+      "month": "2025-01",
+      "asOf": "2025-01-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-01 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 10597.93,
+        "M4": 10137.0,
+        "SPY": 10268.56
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 19.17
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 16.33
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 14.41
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 19.17
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -5.34
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 4.18
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 16.33
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": -25.53
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 8.72
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 14.41
+          }
+        ]
+      },
+      "switches": {
+        "M2": 0,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-02",
+      "asOf": "2025-02-28",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-02 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 9410.87,
+        "M4": 9488.99,
+        "SPY": 10138.21
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "META",
+            "return6mPct": 45.4
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 27.12
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 19.23
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 6.51
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -0.41
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 19.23
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 45.4
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": -19.75
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 2.62
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 27.12
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-03",
+      "asOf": "2025-03-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-03 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 8476.73,
+        "M4": 8751.86,
+        "SPY": 9573.31
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "META",
+            "return6mPct": 28.4
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 5.87
+          },
+          {
+            "symbol": "AAPL",
+            "return6mPct": 5.84
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 5.84
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -4.45
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 4.48
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 28.4
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": -32.78
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 4.67
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 5.87
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-04",
+      "asOf": "2025-04-30",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-04 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 8231.85,
+        "M4": 8683.95,
+        "SPY": 9490.31
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "META",
+            "return6mPct": 0.86
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": -3.74
+          },
+          {
+            "symbol": "AAPL",
+            "return6mPct": -4.46
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": -4.46
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -12.41
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": -6.54
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 0.86
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": -37.38
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": -10.74
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": -3.74
+          }
+        ]
+      },
+      "switches": {
+        "M2": 0,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-05",
+      "asOf": "2025-05-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-05 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 9025.84,
+        "M4": 9815.32,
+        "SPY": 10086.73
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "MSFT",
+            "return6mPct": -2.34
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -3.11
+          },
+          {
+            "symbol": "AAPL",
+            "return6mPct": -5.73
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": -5.73
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -2.34
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": -6.98
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -3.11
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": -32.43
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": -17.94
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": -11.9
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-06",
+      "asOf": "2025-06-30",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-06 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 10210.49,
+        "M4": 11072.79,
+        "SPY": 10605.05
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "META",
+            "return6mPct": 12.93
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 9.13
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 5.43
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": -15.17
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 9.13
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 1.89
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 12.93
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": -19.28
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": -2.24
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 5.43
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-07",
+      "asOf": "2025-07-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-07 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 11037.65,
+        "M4": 12110.77,
+        "SPY": 10849.3
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "META",
+            "return6mPct": 26.27
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 18.46
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 17.67
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": -17.87
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 18.46
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": -6.68
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 26.27
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 17.48
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 17.67
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 15.55
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-08",
+      "asOf": "2025-08-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-08 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 10486.21,
+        "M4": 12098.12,
+        "SPY": 11071.92
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 52.06
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 48.16
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 29.03
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": -11.83
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 29.03
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": -5.72
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 12.41
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 52.06
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 48.16
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 16.3
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-09",
+      "asOf": "2025-09-30",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-09 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 11452.17,
+        "M4": 13025.14,
+        "SPY": 11466.31
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 62.86
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 39.46
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 28.85
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": -3.78
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 28.08
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 25.33
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 10.73
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 62.86
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 39.46
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 28.85
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-10",
+      "asOf": "2025-10-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-10 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 12652.09,
+        "M4": 14597.62,
+        "SPY": 11739.63
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "NVDA",
+            "return6mPct": 72.18
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 69.39
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 57.53
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 14.91
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 38.46
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 57.53
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 27.6
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 57.48
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 72.18
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 69.39
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-11",
+      "asOf": "2025-11-30",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-11 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 11349.18,
+        "M4": 14214.15,
+        "SPY": 11762.53
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 163.09
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 85.93
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 81.46
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 27.54
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 31.46
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 77.44
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 18.27
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 163.09
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 85.93
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 81.46
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2025-12",
+      "asOf": "2025-12-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2025-12 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 11368.08,
+        "M4": 14293.72,
+        "SPY": 11771.91
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 96.45
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 86.83
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 51.82
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 39.13
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 7.25
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 86.83
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 0.22
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 96.45
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 31.0
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 51.82
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-01",
+      "asOf": "2026-01-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-01 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 12402.67,
+        "M4": 14758.26,
+        "SPY": 11945.4
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 77.88
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 50.92
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 34.96
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 32.78
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -2.43
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 77.88
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -10.43
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 50.92
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 18.06
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 34.96
+          }
+        ]
+      },
+      "switches": {
+        "M2": 0,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-02",
+      "asOf": "2026-02-28",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-02 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 11994.48,
+        "M4": 14055.89,
+        "SPY": 11842.17
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 76.41
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 37.61
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 34.27
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 25.27
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -19.06
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 76.41
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -7.22
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 34.27
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 7.47
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 37.61
+          }
+        ]
+      },
+      "switches": {
+        "M2": 0,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-03",
+      "asOf": "2026-03-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-03 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 11370.21,
+        "M4": 13282.42,
+        "SPY": 11257.4
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "TSM",
+            "return6mPct": 63.2
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 46.65
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 23.11
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 14.02
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -22.17
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 46.65
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -12.12
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 23.11
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 1.74
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 63.2
+          }
+        ]
+      },
+      "switches": {
+        "M2": 0,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-04",
+      "asOf": "2026-04-30",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-04 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 16117.91,
+        "M4": 16389.2,
+        "SPY": 12440.03
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 25.74
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 21.67
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 18.45
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": -0.14
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -28.23
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 18.45
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -21.96
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 25.74
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": -6.52
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 21.67
+          }
+        ]
+      },
+      "switches": {
+        "M2": 0,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-05",
+      "asOf": "2026-05-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-05 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 18808.73,
+        "M4": 18379.5,
+        "SPY": 13094.69
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 38.41
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 37.03
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 32.56
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 0.55
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -20.92
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 37.03
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -5.46
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 38.41
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": -1.43
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 32.56
+          }
+        ]
+      },
+      "switches": {
+        "M2": 0,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-06",
+      "asOf": "2026-06-30",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-06 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 20157.21,
+        "M4": 17869.1,
+        "SPY": 12959.91
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 137.25
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 44.34
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 19.3
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 12.12
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -8.08
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 18.95
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -2.22
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 137.25
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 19.3
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 44.34
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-07",
+      "asOf": "2026-07-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-07 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 17872.74,
+        "M4": 17786.58,
+        "SPY": 12964.43
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 171.25
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 57.96
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 14.32
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 6.63
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": -22.53
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 14.32
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -14.51
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 171.25
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 7.42
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 57.96
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-08",
+      "asOf": "2026-08-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-08 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 18108.22,
+        "M4": 18337.87,
+        "SPY": 13311.86
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 101.14
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 22.92
+          },
+          {
+            "symbol": "AAPL",
+            "return6mPct": 19.27
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 19.27
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 8.48
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 5.5
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -22.16
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 101.14
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 5.16
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 22.92
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-09",
+      "asOf": "2026-09-30",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-09 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 20157.91,
+        "M4": 20384.6,
+        "SPY": 13268.02
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 135.11
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 29.69
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 24.75
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 20.15
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 29.69
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 8.99
+          },
+          {
+            "symbol": "META",
+            "return6mPct": -11.54
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 135.11
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 24.75
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 11.45
+          }
+        ]
+      },
+      "switches": {
+        "M2": 2,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-10",
+      "asOf": "2026-10-31",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-10 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 18345.43,
+        "M4": 18419.69,
+        "SPY": 13147.8
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 200.72
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 39.12
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 35.67
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 31.45
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 39.12
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": 19.8
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 26.97
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 200.72
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 31.25
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 35.67
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    },
+    {
+      "month": "2026-11",
+      "asOf": "2026-11-30",
+      "source": "Muse backtest \u2014 Yahoo Finance adjusted monthly closes, 2026-11 month-end; M2 top-3 by trailing 6m return, 0.10% per name changed",
+      "nav": {
+        "M2": 17170.6,
+        "M4": 17210.78,
+        "SPY": 12751.14
+      },
+      "holdings": {
+        "M2": [
+          {
+            "symbol": "AMD",
+            "return6mPct": 42.4
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 28.51
+          },
+          {
+            "symbol": "AAPL",
+            "return6mPct": 27.23
+          }
+        ],
+        "M4": [
+          {
+            "symbol": "AAPL",
+            "return6mPct": 27.23
+          },
+          {
+            "symbol": "MSFT",
+            "return6mPct": 28.51
+          },
+          {
+            "symbol": "GOOGL",
+            "return6mPct": -27.19
+          },
+          {
+            "symbol": "META",
+            "return6mPct": 0.68
+          },
+          {
+            "symbol": "AMD",
+            "return6mPct": 42.4
+          },
+          {
+            "symbol": "NVDA",
+            "return6mPct": 2.77
+          },
+          {
+            "symbol": "TSM",
+            "return6mPct": 3.06
+          }
+        ]
+      },
+      "switches": {
+        "M2": 1,
+        "M4": 0
+      }
+    }
+  ],
+  "note": "Historical segment Jan 2025-Nov 2026 supplied by Muse 28 Dec 2026 (simulated backtest, Dec 2024 US$10,000 baseline, Yahoo adjusted monthly closes cross-checked monthly vs daily). Dec 2026 point and Jan 2027 live holdings follow after 31 Dec 2026 closes."
 }
