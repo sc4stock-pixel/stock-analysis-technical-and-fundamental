@@ -52,7 +52,7 @@ export async function GET() {
   }
 
   const { file, issues } = parsePaperTrackFile(raw);
-  const stats = deriveStats(file.points);
+  const stats = deriveStats(file.points, file.historicalPoints);
   const freshness = deriveFreshness(file.points, {
     updated: file.updated,
     staleAfterDays: file.staleAfterDays,
@@ -61,6 +61,7 @@ export async function GET() {
   const body: PaperTrackResponse = {
     track: file,
     points: file.points,
+    historicalPoints: file.historicalPoints,
     stats,
     freshness,
     issues,

@@ -6,6 +6,8 @@ import {
   PAPER_TRACK_RULES,
   buildIndexSeries,
   buildMonthlyRows,
+  buildTrackMonthlyRows,
+  buildTrackSeries,
   deriveFreshness,
   deriveStats,
   formatPct,
@@ -56,6 +58,7 @@ describe("parsePaperTrackFile — committed file is schema-valid and empty", () 
     expect(res.issues).toEqual([]);
     expect(res.file.schemaVersion).toBe(1);
     expect(res.file.points).toEqual([]);
+    expect(res.file.historicalPoints).toEqual([]);
     expect(res.file.staleAfterDays).toBe(45);
     const fresh = deriveFreshness(res.file.points, {
       updated: res.file.updated,
@@ -318,5 +321,292 @@ describe("chart label thinning and formatting", () => {
     expect(shortMonth("2027-01")).toBe("Jan 27");
     expect(shortMonth("2026-12")).toBe("Dec 26");
     expect(shortMonth("bogus")).toBe("bogus");
+  });
+});
+
+// ── issue #99: historical backtest segment ────────────────────────────────────
+
+function histPoint(month: string, over: Record<string, unknown> = {}): Record<string, unknown> {
+  return {
+    month,
+    asOf: `${month}-28`,
+    source: "Muse backtest — Yahoo adjusted monthly closes",
+    nav: { M2: 10000, M4: 10000, SPY: 10000 },
+    ...over,
+  };
+}
+
+function fileWithHistory(historicalPoints: unknown[], points: unknown[] = []): Record<string, unknown> {
+  return {
+    schemaVersion: 1,
+    updated: "2026-12-28T03:00:00Z",
+    staleAfterDays: 45,
+    points,
+    historicalPoints,
+  };
+}
+
+describe("parsePaperTrackFile — historicalPoints (issue #99)", () => {
+  it("accepts cited historical months with nav only (holdings/switches optional)", () => {
+    const res = parsePaperTrackFile(
+      fileWithHistory([
+        histPoint("2026-11", { nav: { M2: 12000, M4: 10500, SPY: 10200 } }),
+        histPoint("2026-10", { nav: { M2: 10000, M4: 10000, SPY: 10000 } }),
+      ]),
+    );
+    expect(res.issues).toEqual([]);
+    expect(res.file.historicalPoints.map((p) => p.month)).toEqual(["2026-10", "2026-11"]);
+    expect(res.file.historicalPoints[1].nav.M2).toBe(12000);
+    expect(res.file.historicalPoints[1].holdings).toBeUndefined();
+    expect(res.file.historicalPoints[1].switches).toBeUndefined();
+  });
+
+  it("validates holdings and switches when supplied on a historical month", () => {
+    const withExtras = histPoint("2026-11", {
+      holdings: {
+        M2: [
+          { symbol: "AAPL", return6mPct: 12.3 },
+          { symbol: "MSFT", return6mPct: 9.1 },
+          { symbol: "NVDA", return6mPct: 25.4 },
+        ],
+        M4: PAPER_TRACK_BASKET.map((symbol, i) => ({ symbol, return6mPct: 5 + i })),
+      },
+      switches: { M2: 2, M4: 0 },
+    });
+    const ok = parsePaperTrackFile(fileWithHistory([withExtras]));
+    expect(ok.issues).toEqual([]);
+    expect(ok.file.historicalPoints[0].holdings?.M2).toHaveLength(3);
+    expect(ok.file.historicalPoints[0].switches).toEqual({ M2: 2, M4: 0 });
+
+    const badHoldings = parsePaperTrackFile(
+      fileWithHistory([
+        histPoint("2026-11", {
+          holdings: {
+            M2: [{ symbol: "AAPL", return6mPct: 1 }],
+            M4: PAPER_TRACK_BASKET.map((symbol) => ({ symbol, return6mPct: 1 })),
+          },
+        }),
+      ]),
+    );
+    expect(badHoldings.file.historicalPoints).toHaveLength(0);
+    expect(badHoldings.issues.join(" ")).toContain("holdings.M2 must list 3 names");
+
+    const badSwitches = parsePaperTrackFile(
+      fileWithHistory([histPoint("2026-11", { switches: { M2: -1, M4: 0 } })]),
+    );
+    expect(badSwitches.file.historicalPoints).toHaveLength(0);
+    expect(badSwitches.issues.join(" ")).toContain("switches.M2/M4");
+  });
+
+  it("drops an unsourced historical point (missing source, asOf or nav)", () => {
+    const noSource = parsePaperTrackFile(fileWithHistory([histPoint("2026-11", { source: "" })]));
+    expect(noSource.file.historicalPoints).toHaveLength(0);
+    expect(noSource.issues.join(" ")).toContain("missing source citation");
+
+    const noAsOf = parsePaperTrackFile(fileWithHistory([histPoint("2026-11", { asOf: "nope" })]));
+    expect(noAsOf.file.historicalPoints).toHaveLength(0);
+    expect(noAsOf.issues.join(" ")).toContain("missing or invalid asOf");
+
+    const noNav = parsePaperTrackFile(
+      fileWithHistory([histPoint("2026-11", { nav: { M2: 10000, M4: 10000 } })]),
+    );
+    expect(noNav.file.historicalPoints).toHaveLength(0);
+    expect(noNav.issues.join(" ")).toContain("nav.SPY missing or invalid");
+  });
+
+  it("rejects historical months outside Jan 2025 → Dec 2026 and drops duplicates", () => {
+    const before = parsePaperTrackFile(fileWithHistory([histPoint("2024-12")]));
+    expect(before.file.historicalPoints).toHaveLength(0);
+    expect(before.issues.join(" ")).toContain("predates the 2025-01 historical start");
+
+    const after = parsePaperTrackFile(fileWithHistory([histPoint("2027-01")]));
+    expect(after.file.historicalPoints).toHaveLength(0);
+    expect(after.issues.join(" ")).toContain("live months belong in points");
+
+    const dup = parsePaperTrackFile(
+      fileWithHistory([
+        histPoint("2026-11", { nav: { M2: 12000, M4: 10500, SPY: 10200 } }),
+        histPoint("2026-11", { nav: { M2: 99999, M4: 99999, SPY: 99999 } }),
+      ]),
+    );
+    expect(dup.file.historicalPoints).toHaveLength(1);
+    expect(dup.file.historicalPoints[0].nav.M2).toBe(12000);
+    expect(dup.issues.join(" ")).toContain("duplicate month");
+  });
+
+  it("absent historicalPoints is valid (backwards compatible); non-array is reported", () => {
+    const absent = parsePaperTrackFile({ schemaVersion: 1, updated: null, points: [] });
+    expect(absent.issues).toEqual([]);
+    expect(absent.file.historicalPoints).toEqual([]);
+
+    const notArray = parsePaperTrackFile({ ...fileWithHistory([]), historicalPoints: "soon" });
+    expect(notArray.file.historicalPoints).toEqual([]);
+    expect(notArray.issues.join(" ")).toContain("historicalPoints must be an array");
+  });
+});
+
+describe("buildTrackSeries — continuous chained NAV across the Jan 2027 boundary (issue #99)", () => {
+  const hist = [
+    histPoint("2026-10", { nav: { M2: 10000, M4: 10000, SPY: 10000 } }),
+    histPoint("2026-11", { nav: { M2: 12000, M4: 10500, SPY: 10200 } }),
+    histPoint("2026-12", { nav: { M2: 9000, M4: 10000, SPY: 10100 } }),
+  ];
+  const live = [
+    point("2027-01", { nav: { M2: 10200, M4: 10100, SPY: 10050 } }),
+    point("2027-02", { nav: { M2: 9690, M4: 9999, SPY: 9949.5 } }),
+  ];
+  const parsedHist = parsePaperTrackFile(fileWithHistory(hist, live)).file.historicalPoints;
+  const parsedLive = parsePaperTrackFile(fileWithHistory(hist, live)).file.points;
+
+  it("starts at Dec 2024 = 100 and chains live onto the Dec 2026 handoff (no reset)", () => {
+    const s = buildTrackSeries(parsedHist, parsedLive);
+    expect(s.indexedFrom).toBe("2024-12-31");
+    expect(s.points.map((p) => p.month)).toEqual([
+      "2024-12",
+      "2026-10",
+      "2026-11",
+      "2026-12",
+      "2027-01",
+      "2027-02",
+    ]);
+    expect(s.points[0]).toMatchObject({ month: "2024-12", segment: "historical", baseline: true, M2: 100, M4: 100, SPY: 100 });
+    expect(s.points[1].M2).toBeCloseTo(100, 6);
+    expect(s.points[2].M2).toBeCloseTo(120, 6);
+    expect(s.points[3].M2).toBeCloseTo(90, 6); // handoff
+    expect(s.handoffIndex).toBe(3);
+    // live Jan 2027: 90 × 10200/10000 = 91.8 — continuous from 90, not a reset to 102
+    expect(s.points[4].M2).toBeCloseTo(91.8, 6);
+    expect(s.points[4].M4).toBeCloseTo(101, 6);
+    expect(s.points[4].SPY).toBeCloseTo(101.505, 6);
+    expect(s.points[5].M2).toBeCloseTo(87.21, 6);
+    expect(s.points[5].segment).toBe("live");
+  });
+
+  it("carries the last historical level forward to a Dec 2026 anchor when Dec 2026 is absent", () => {
+    const h = parsePaperTrackFile(
+      fileWithHistory([
+        histPoint("2026-10", { nav: { M2: 10000, M4: 10000, SPY: 10000 } }),
+        histPoint("2026-11", { nav: { M2: 12000, M4: 10500, SPY: 10200 } }),
+      ]),
+    ).file.historicalPoints;
+    const l = parsePaperTrackFile(
+      fileWithHistory([], [point("2027-01", { nav: { M2: 10200, M4: 10100, SPY: 10050 } })]),
+    ).file.points;
+    const s = buildTrackSeries(h, l);
+    expect(s.points.map((p) => p.month)).toEqual(["2024-12", "2026-10", "2026-11", "2026-12", "2027-01"]);
+    const anchor = s.points[3];
+    expect(anchor.anchor).toBe(true);
+    expect(anchor.asOf).toBeNull();
+    expect(anchor.M2).toBeCloseTo(120, 6); // carried forward, no return invented
+    expect(s.handoffIndex).toBe(3);
+    expect(s.points[4].M2).toBeCloseTo(122.4, 6); // 120 × 1.02
+  });
+
+  it("historical only: no live points, handoff is the last historical month", () => {
+    const s = buildTrackSeries(parsedHist, []);
+    expect(s.hasLive).toBe(false);
+    expect(s.points).toHaveLength(4);
+    expect(s.handoffIndex).toBe(3);
+    expect(s.points.every((p) => p.segment === "historical")).toBe(true);
+  });
+
+  it("live only: identical to the issue #97 index series (Dec 2026 = 100)", () => {
+    const s = buildTrackSeries([], parsedLive);
+    expect(s.indexedFrom).toBe("2026-12-31");
+    expect(s.points.map((p) => p.month)).toEqual(["2026-12", "2027-01", "2027-02"]);
+    expect(s.points[0]).toMatchObject({ M2: 100, M4: 100, SPY: 100, baseline: true });
+    expect(s.points[1].M2).toBeCloseTo(102, 6);
+    expect(s.handoffIndex).toBe(0);
+    const legacy = buildIndexSeries(parsedLive);
+    expect(s.points.map((p) => p.M2)).toEqual(legacy.map((p) => p.M2));
+  });
+});
+
+describe("buildTrackMonthlyRows & deriveStats — two scopes with month denominators (issue #99)", () => {
+  const hist = [
+    histPoint("2026-10", { nav: { M2: 10000, M4: 10000, SPY: 10000 } }),
+    histPoint("2026-11", { nav: { M2: 12000, M4: 10500, SPY: 10200 } }),
+    histPoint("2026-12", { nav: { M2: 9000, M4: 10000, SPY: 10100 } }),
+  ];
+  const live = [
+    point("2027-01", { nav: { M2: 10200, M4: 10100, SPY: 10050 }, switches: { M2: 1, M4: 0 } }),
+    point("2027-02", { nav: { M2: 9690, M4: 9999, SPY: 9949.5 }, switches: { M2: 2, M4: 0 } }),
+  ];
+  const parsedFile = parsePaperTrackFile(fileWithHistory(hist, live)).file;
+
+  it("rows cover historical + live months with chained cumulative (no reset at Jan 2027)", () => {
+    const rows = buildTrackMonthlyRows(parsedFile.historicalPoints, parsedFile.points);
+    expect(rows.map((r) => r.month)).toEqual(["2026-10", "2026-11", "2026-12", "2027-01", "2027-02"]);
+    expect(rows.map((r) => r.segment)).toEqual(["historical", "historical", "historical", "live", "live"]);
+    // first historical month: +0% vs Dec 2024 baseline
+    expect(rows[0].monthlyPct.M2).toBeCloseTo(0, 6);
+    expect(rows[0].cumulativePct.M2).toBeCloseTo(0, 6);
+    // historical: +20%, -25%
+    expect(rows[1].monthlyPct.M2).toBeCloseTo(20, 6);
+    expect(rows[2].monthlyPct.M2).toBeCloseTo(-25, 6);
+    expect(rows[2].cumulativePct.M2).toBeCloseTo(-10, 6);
+    // live Jan 2027: monthly is the live return (+2%), cumulative is chained from Dec 2024 (-8.2%)
+    expect(rows[3].monthlyPct.M2).toBeCloseTo(2, 6);
+    expect(rows[3].cumulativePct.M2).toBeCloseTo(-8.2, 6);
+    expect(rows[4].cumulativePct.M2).toBeCloseTo(-12.79, 6);
+    // switches carried through on live rows, null on historical rows without them
+    expect(rows[0].switches).toBeNull();
+    expect(rows[3].switches).toEqual({ M2: 1, M4: 0 });
+  });
+
+  it("deriveStats shows since-Dec-2024 and since-live-start scopes with their own denominators", () => {
+    const st = deriveStats(parsedFile.points, parsedFile.historicalPoints);
+    expect(st.historicalMonths).toBe(3);
+    expect(st.liveMonths).toBe(2);
+
+    // since Dec 2024: 5 months (3 simulated + 2 live), chained from 100
+    expect(st.sinceDec2024.months).toBe(5);
+    const m2 = st.sinceDec2024.byStrategy.M2;
+    expect(m2.totalMonths).toBe(5);
+    expect(m2.winMonths).toBe(2); // +20% (Nov 26), +2% (Jan 27)
+    expect(m2.cumulativeReturnPct).toBeCloseTo(-12.79, 6);
+    expect(m2.maxDrawdownPct).toBeCloseTo((87.21 / 120 - 1) * 100, 6); // peak 120 → 87.21
+    expect(st.sinceDec2024.byStrategy.M4.cumulativeReturnPct).toBeCloseTo(-0.01, 6);
+    expect(st.sinceDec2024.byStrategy.M4.maxDrawdownPct).toBeCloseTo((99.99 / 105 - 1) * 100, 6);
+    expect(st.sinceDec2024.byStrategy.SPY.winMonths).toBe(2);
+    expect(st.sinceDec2024.switches).toBeNull(); // historical months supplied no switches
+
+    // since live start: 2 months, live baseline Dec 2026 = 10,000 — historical dip excluded
+    expect(st.sinceLiveStart.months).toBe(2);
+    const lm2 = st.sinceLiveStart.byStrategy.M2;
+    expect(lm2.totalMonths).toBe(2);
+    expect(lm2.winMonths).toBe(1); // +2%, -5%
+    expect(lm2.cumulativeReturnPct).toBeCloseTo(-3.1, 6);
+    expect(lm2.maxDrawdownPct).toBeCloseTo(-5, 6); // peak 10,200 (Jan) → 9,690 (Feb)
+    expect(st.sinceLiveStart.byStrategy.M4.maxDrawdownPct).toBeCloseTo(-1, 6);
+    expect(st.sinceLiveStart.switches).toEqual({ M2: 3, M4: 0 });
+
+    // #97 live-only fields unchanged
+    expect(st.months).toBe(2);
+    expect(st.byStrategy.M2.cumulativeReturnPct).toBeCloseTo(-3.1, 6);
+    expect(st.switches).toEqual({ M2: 3, M4: 0 });
+  });
+
+  it("switches aggregate in since-Dec-2024 when every month supplies them", () => {
+    const h = hist.map((p) => ({
+      ...(p as Record<string, unknown>),
+      switches: { M2: 1, M4: 0 },
+    }));
+    const file = parsePaperTrackFile(fileWithHistory(h, live)).file;
+    const st = deriveStats(file.points, file.historicalPoints);
+    expect(st.sinceDec2024.switches).toEqual({ M2: 3 + 3, M4: 0 });
+    expect(st.sinceDec2024.byStrategy.M2.totalMonths).toBe(5);
+  });
+
+  it("historical only: since-Dec-2024 has the historical denominator, live scope is empty", () => {
+    const file = parsePaperTrackFile(fileWithHistory(hist)).file;
+    const st = deriveStats(file.points, file.historicalPoints);
+    expect(st.sinceDec2024.months).toBe(3);
+    expect(st.sinceDec2024.byStrategy.M2.winMonths).toBe(1); // +20% only (Oct is 0%, Dec -25%)
+    expect(st.sinceDec2024.byStrategy.M2.cumulativeReturnPct).toBeCloseTo(-10, 6);
+    expect(st.sinceDec2024.byStrategy.M2.maxDrawdownPct).toBeCloseTo(-25, 6);
+    expect(st.sinceLiveStart.months).toBe(0);
+    expect(st.sinceLiveStart.byStrategy.M2.cumulativeReturnPct).toBeNull();
+    expect(st.sinceLiveStart.switches).toEqual({ M2: 0, M4: 0 });
   });
 });
