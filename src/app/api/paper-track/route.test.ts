@@ -23,13 +23,50 @@ afterEach(() => {
   vi.useRealTimers();
   vi.unstubAllGlobals();
   vi.resetModules();
+  vi.doUnmock("../../../../momentum_paper_track.json");
 });
 
 describe("GET /api/paper-track", () => {
-  it("falls back to the bundled seeded file when raw main is unreachable (empty state, zero issues)", async () => {
+  it("falls back to the bundled file when raw main is unreachable (contents-agnostic, zero issues)", async () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date("2026-12-28T03:00:00Z"));
     vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new Error("offline")));
+    const { GET } = await import("@/app/api/paper-track/route");
+    const res = await GET();
+    expect(res.status).toBe(200);
+    const body = await res.json();
+    expect(body.track.schemaVersion).toBe(1);
+    expect(body.issues).toEqual([]);
+    // Live points stay empty until the first point after Jan 2027 month-end;
+    // historical (simulated) points are Muse-supplied and may be non-empty.
+    expect(body.points).toEqual([]);
+    expect(Array.isArray(body.historicalPoints)).toBe(true);
+    expect(body.stats.months).toBe(0);
+    expect(body.stats.historicalMonths).toBe(body.historicalPoints.length);
+    expect(body.stats.liveMonths).toBe(0);
+    expect(body.stats.byStrategy.M2.cumulativeReturnPct).toBeNull();
+    expect(body.stats.sinceLiveStart.months).toBe(0);
+    const historicalInScope = body.historicalPoints.filter(
+      (p: { month: string }) => p.month >= "2024-12",
+    ).length;
+    expect(body.stats.sinceDec2024.months).toBe(historicalInScope);
+    // Freshness tracks live points only, so the empty live state still shows empty.
+    expect(body.freshness.status).toBe("empty");
+  });
+
+  it("falls back to an empty bundled seed as the explicit empty state (synthetic empty fixture)", async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-28T03:00:00Z"));
+    vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new Error("offline")));
+    vi.doMock("../../../../momentum_paper_track.json", () => ({
+      default: {
+        schemaVersion: 1,
+        updated: null,
+        staleAfterDays: 45,
+        points: [],
+        historicalPoints: [],
+      },
+    }));
     const { GET } = await import("@/app/api/paper-track/route");
     const res = await GET();
     expect(res.status).toBe(200);

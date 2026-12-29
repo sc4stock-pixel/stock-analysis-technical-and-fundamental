@@ -50,16 +50,28 @@ function parsed(points: unknown[]) {
   return parsePaperTrackFile(fileWith(points));
 }
 
-describe("parsePaperTrackFile — committed file is schema-valid and empty", () => {
-  it("the committed momentum_paper_track.json parses with zero issues and no invented points", () => {
+describe("parsePaperTrackFile — committed file is schema-valid (contents-agnostic)", () => {
+  it("the committed momentum_paper_track.json parses with zero issues and no dropped or invented points", () => {
     const file = path.join(process.cwd(), "momentum_paper_track.json");
     const raw = JSON.parse(fs.readFileSync(file, "utf8"));
     const res = parsePaperTrackFile(raw);
     expect(res.issues).toEqual([]);
     expect(res.file.schemaVersion).toBe(1);
+    expect(res.file.staleAfterDays).toBe(45);
+    // Muse-supplied data: the file may hold live and/or historical points at any
+    // time. Zero issues above means nothing was dropped or repaired, so every
+    // committed entry must survive validation and nothing extra may appear.
+    expect(res.file.points).toHaveLength(Array.isArray(raw.points) ? raw.points.length : 0);
+    expect(res.file.historicalPoints).toHaveLength(
+      Array.isArray(raw.historicalPoints) ? raw.historicalPoints.length : 0,
+    );
+  });
+
+  it("empty-state freshness is covered on a synthetic empty fixture", () => {
+    const res = parsePaperTrackFile(fileWith([]));
+    expect(res.issues).toEqual([]);
     expect(res.file.points).toEqual([]);
     expect(res.file.historicalPoints).toEqual([]);
-    expect(res.file.staleAfterDays).toBe(45);
     const fresh = deriveFreshness(res.file.points, {
       updated: res.file.updated,
       staleAfterDays: res.file.staleAfterDays,
