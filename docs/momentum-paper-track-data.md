@@ -38,10 +38,10 @@ existing middleware (every non-public route is).
 
 | File | Role |
 |------|------|
-| `momentum_paper_track.json` (repo root) | **Muse-supplied data**, `schemaVersion: 1`. The only place paper-track numbers live. Seeded empty (`points: []`, `historicalPoints: []`). |
+| `momentum_paper_track.json` (repo root) | **Muse-supplied data**, `schemaVersion: 1`. The only place paper-track numbers live. `historicalPoints` populated by Muse's backtest (2025-01 → 2026-11); live `points` start after Jan 2027 month-end. |
 | `src/lib/paperTrack.ts` | Types + pure validation / sanitising / derived stats / freshness / formatting / locked rules / chained series across both segments. |
-| `src/app/api/paper-track/route.ts` | `GET /api/paper-track` — serves the parsed file + derived stats (both scopes) + freshness verdict (falls back to the bundled seeded file if raw main is unreachable). |
-| `src/app/api/paper-track/route.test.ts` | Handler tests: fallback empty state, cited live point, historical + live points with both scopes. |
+| `src/app/api/paper-track/route.ts` | `GET /api/paper-track` — serves the parsed file + derived stats (both scopes) + freshness verdict (falls back to the bundled file if raw main is unreachable). |
+| `src/app/api/paper-track/route.test.ts` | Handler tests: fallback to the bundled file (contents-agnostic) + synthetic empty-seed fallback, cited live point, historical + live points with both scopes. |
 | `src/app/paper-track/page.tsx` | Dedicated route (server component wrapper + metadata). |
 | `src/components/paper-track/PaperTrackPanel.tsx` | Client container (fetch + loading/error). |
 | `src/components/paper-track/PaperTrackView.tsx` | Pure presentational view (server-render tested). |
@@ -125,9 +125,10 @@ covered by that point's `asOf` + `source`. Enforced in three places:
 2. **UI (`PaperTrackView`)** — only parsed points reach the view, so a dropped
    point's numbers never appear anywhere (chart, stats, holdings, table).
 3. **Test guard (`src/lib/paperTrack.test.ts`)** — the committed
-   `momentum_paper_track.json` must parse with **zero** issues, and is asserted
-   to have **zero** live points and **zero** historical points (seeded empty;
-   no invented data).
+   `momentum_paper_track.json` must parse with **zero** issues, and is
+   contents-agnostic: every committed live/historical point must survive
+   validation (no silent drops, no invented points). Empty-state rendering and
+   freshness are covered on synthetic empty fixtures.
 
 ### Chained NAV series — continuous across Jan 2027 (issue #99)
 
