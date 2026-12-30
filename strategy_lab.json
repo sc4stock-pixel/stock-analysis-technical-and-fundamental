@@ -1,8 +1,43 @@
 {
   "schemaVersion": 1,
-  "updated": null,
+  "updated": "2026-12-30T05:25:00Z",
   "staleAfterDays": 45,
-  "candidates": [],
+  "candidates": [
+    {
+      "id": "momentum-m2-vs-m4",
+      "name": "Monthly momentum: M2 top-3 vs M4 equal-weight (7 US names)",
+      "proposedDate": "2026-12-25",
+      "mechanism": "Rank AAPL/MSFT/GOOGL/META/AMD/NVDA/TSM by trailing 6-month return monthly; M2 equal-weights top 3, M4 equal-weights all 7; SPY reference; 0.10% per name changed.",
+      "evidence": "Locked 2023-01-2026-11 (47 months): M2 62.6% CAGR/Sharpe 1.50/maxDD 22.3%; M4 52.5%/1.73/15.6%; top-3+cash won selection but weakest locked. Simulated Jan 2025-Nov 2026: M2 +71.7% vs M4 +72.1%, maxDD -22.3% vs -15.6%. Hindsight-picked basket, one AI-bull regime.",
+      "status": "paper",
+      "verdict": "Steven approved paper-tracking M2 vs M4 from Jan 2027, no money moved; Muse recommendation M4 if any, as separate US sleeve.",
+      "trackId": "momentum-m2-m4",
+      "source": "Muse/Kestrel momentum validation PR #94; backfill commit 37acd19",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "supertrend-whipsaw-variants",
+      "name": "SuperTrend whipsaw filters (filtered exit / SMA200-EMA200 / hysteresis)",
+      "proposedDate": "2026-12-25",
+      "mechanism": "Reduce whipsaw exits in live SuperTrend 10/3.0 + close-above-SMA50 system via filtered exits, long-term trend entry filter, or 2-close hysteresis.",
+      "evidence": "Locked 2021-26, 17 symbols: live V0 +88.5%/Sharpe 0.98 beat VA filtered-exit +86.4%/0.92, VB +69.2-69.5%/0.94, VC +82.4%/0.93. Whipsaw exits 55/330 to 44/306 under VA, not enough to pay.",
+      "status": "rejected",
+      "verdict": "Steven approved merging PR #92 as analysis record only; live V0 unchanged.",
+      "source": "Kestrel backtest PR #92, verified by Muse",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "opening-gap-predictor",
+      "name": "Opening-gap predictor (HSI/HSTECH)",
+      "proposedDate": "2026-12-24",
+      "mechanism": "Predict HK opening gap from overnight US/sector/ADR moves, HSI/A50 futures, FX, VIX known before 09:30 HKT; ridge/logistic model, walk-forward, bucketed hit rates.",
+      "evidence": "Example card quoted 89.4% strong-signal bucket hit rate over 5 years/1,208 days; HSI futures already price most of it, so direction accuracy is not trading edge. Not built or backtested here.",
+      "status": "parked",
+      "verdict": "Steven chose explanation only 24 Dec 2026; parked until he asks.",
+      "source": "Muse explanation 24 Dec 2026",
+      "asOf": "2026-12-30"
+    }
+  ],
   "tracks": [],
-  "note": "Seeded empty 30 Dec 2026 (issue #103). Muse supplies decided scout entries (candidates[]) and any additional approved strategy tracks (tracks[]) as data — see docs/strategy-lab-data.md."
+  "note": "Seeded by Muse 30 Dec 2026 with already-decided entries. Monthly scout candidates append here from Jan 2027."
 }
