@@ -435,6 +435,11 @@ export default function Dashboard() {
           )}
         </div>
         <div className="flex items-center gap-2">
+          <Link href="/strategy-lab"
+            title="Strategy Lab — scout log + paper tracks (separate page)"
+            className="px-3 py-1.5 text-xs border border-[#1e2d4a] text-[#6b85a0] hover:border-[#00d4ff] hover:text-[#00d4ff] rounded transition-all">
+            🧪 STRATEGY LAB
+          </Link>
           <Link href="/paper-track"
             title="Momentum M2 vs M4 paper track (separate page)"
             className="px-3 py-1.5 text-xs border border-[#1e2d4a] text-[#6b85a0] hover:border-[#00d4ff] hover:text-[#00d4ff] rounded transition-all">
