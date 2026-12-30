@@ -14,7 +14,7 @@ import {
   shortMonth,
   type TrackDefinition,
 } from "@/lib/strategyTrack";
-import { parseStrategyLabFile } from "@/lib/strategyLab";
+import { MOMENTUM_TRACK_ID, parseStrategyLabFile } from "@/lib/strategyLab";
 
 // ── fixtures (synthetic — never committed JSON) ──────────────────────────────
 
@@ -462,7 +462,7 @@ describe("committed strategy_lab.json is schema-valid (contents-agnostic, issue 
   it("parses with zero issues and every supplied candidate/track survives", () => {
     const filePath = path.join(process.cwd(), "strategy_lab.json");
     const raw = JSON.parse(fs.readFileSync(filePath, "utf8"));
-    const { file, issues } = parseStrategyLabFile(raw);
+    const { file, issues } = parseStrategyLabFile(raw, { knownTrackIds: [MOMENTUM_TRACK_ID] });
     expect(issues).toEqual([]);
     expect(file.schemaVersion).toBe(1);
     // Contents-agnostic: whatever Muse has supplied must survive validation —
