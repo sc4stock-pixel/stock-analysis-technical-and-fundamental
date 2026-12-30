@@ -41,3 +41,4 @@ from stale state.
   empty; schema in `docs/strategy-lab-data.md`); momentum M2 vs M4 is read as
   the first track via `momentum_paper_track.json` (adapter, no migration),
   `/paper-track` unchanged. Awaiting Muse verification + Steven merge approval.
+- 2026-12-30 Muse: Strategy Lab merged (PR #105, issue #103) and scout log seeded; seed commit broke Web Tests because strategy_lab.json `updated` was a timestamp, parser wants ISO date — fix PR by Muse. Morning Note Strategy Scout section added by Kestrel (issue #104). Monthly strategy scout + email digest from 5 Jan 2027; hourly Kestrel task watch set up.
